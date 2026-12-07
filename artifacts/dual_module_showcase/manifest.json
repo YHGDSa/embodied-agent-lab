@@ -1,0 +1,118 @@
+{
+  "duration_s": 45,
+  "fps": 25,
+  "frames": 1125,
+  "canvas_size": [
+    1120,
+    720
+  ],
+  "footage_size": [
+    640,
+    480
+  ],
+  "footage_upscaled": false,
+  "audio": false,
+  "source_files_unchanged": true,
+  "source_sha256": {
+    "artifacts/m1/deepseek/report.json": "a7136f04af928d0b191eede140b01745b55394d3a118dafc8b850848396bcea3",
+    "artifacts/m1/contract_v2/validation_summary.json": "c21bbcb718cfd6581ae1bd5ec6e44d8182f181098cd7b8f6163604b7778dbc52",
+    "artifacts/new_m2/summary.json": "60ffcb74f1132fd70869fe5de2cd894cae5339d065641960fb874864fcc21fa8",
+    "artifacts/new_m2/act/fp32/episodes.json": "f92887c310fb753c75ebe95e0400e278011df0fba3aec93445a72a833018cef7",
+    "artifacts/m2/skill_conditioned_v1/summary.json": "4b2240ba099d80ca2f852ffc99ef0798cbe7b63b863a299e8d824e898223f0d8",
+    "artifacts/m1/deepseek/demo.mp4": "4984ad23171a539999db32644617763791ac3aa0e4d3f5d77f806f08c2f6bc7b",
+    "artifacts/new_m2/act/fp32/seed_1001.mp4": "84db1ee653072069074436608086588458a9a430c940e1161ff9066e49a9e9a0",
+    "artifacts/new_m2/act/fp32/seed_1000.mp4": "c93b3e403b3869f94418942cc444486a26396bb882a91ea306b9dd3566a62251",
+    "artifacts/stage_showcase/embodied_stage_30s.mp4": "52375156ae3d57b5c9f379d430d5d00c3b139463c4618b8aa9b6199a39d4d0ed"
+  },
+  "segments": [
+    {
+      "name": "intro",
+      "start_s": 0,
+      "end_s": 3,
+      "source": null,
+      "source_metadata": null,
+      "speed": null,
+      "tail_hold_s": 0
+    },
+    {
+      "name": "m1_api",
+      "start_s": 3,
+      "end_s": 9,
+      "source": "artifacts/m1/deepseek/demo.mp4",
+      "source_metadata": {
+        "fps": 25.0,
+        "frames": 137,
+        "duration_s": 5.48,
+        "size": [
+          640,
+          480
+        ]
+      },
+      "speed": 1,
+      "tail_hold_s": 0.5199999999999996
+    },
+    {
+      "name": "m1_data",
+      "start_s": 9,
+      "end_s": 15,
+      "source": null,
+      "source_metadata": null,
+      "speed": null,
+      "tail_hold_s": 0
+    },
+    {
+      "name": "act_success",
+      "start_s": 15,
+      "end_s": 21,
+      "source": "artifacts/new_m2/act/fp32/seed_1001.mp4",
+      "source_metadata": {
+        "fps": 50.0,
+        "frames": 234,
+        "duration_s": 4.68,
+        "size": [
+          640,
+          480
+        ]
+      },
+      "speed": 1,
+      "tail_hold_s": 1.3200000000000003
+    },
+    {
+      "name": "act_failure",
+      "start_s": 21,
+      "end_s": 29,
+      "source": "artifacts/new_m2/act/fp32/seed_1000.mp4",
+      "source_metadata": {
+        "fps": 50.0,
+        "frames": 400,
+        "duration_s": 8.0,
+        "size": [
+          640,
+          480
+        ]
+      },
+      "speed": 1,
+      "tail_hold_s": 0
+    },
+    {
+      "name": "metrics",
+      "start_s": 29,
+      "end_s": 39,
+      "source": null,
+      "source_metadata": null,
+      "speed": null,
+      "tail_hold_s": 0
+    },
+    {
+      "name": "conclusion",
+      "start_s": 39,
+      "end_s": 45,
+      "source": null,
+      "source_metadata": null,
+      "speed": null,
+      "tail_hold_s": 0
+    }
+  ],
+  "new_experiments": 0,
+  "verification": "ffmpeg full decode and sequential frame count passed"
+}

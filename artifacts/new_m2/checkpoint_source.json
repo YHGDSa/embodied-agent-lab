@@ -1,0 +1,8 @@
+{
+  "repo": "lerobot/act_aloha_sim_transfer_cube_human",
+  "revision": "ba73b2766f1371cdc133ca4efb97eb090d744625",
+  "files": {
+    "config.json": 1334,
+    "model.safetensors": 206766560
+  }
+}

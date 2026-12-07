@@ -1,0 +1,15 @@
+{
+  "elapsed_s_at_delivery": 2047.0693249702454,
+  "primary_budget_s": 14400,
+  "within_budget": true,
+  "physical_episodes_total": 161,
+  "valid_fp32_episodes": 50,
+  "valid_fp16_episodes": 50,
+  "retained_invalid_protocol_episodes": 50,
+  "diagnostic_smoke_episodes": 10,
+  "paced_episodes": 1,
+  "training_updates": 0,
+  "backup_activated": false,
+  "ort_executed": false,
+  "status": "completed; closed-loop reproduction passed; FP16 benefit threshold not met; retain FP32"
+}

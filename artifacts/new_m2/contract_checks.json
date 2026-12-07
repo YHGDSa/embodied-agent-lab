@@ -1,0 +1,9 @@
+{
+  "official_preprocessing_equal": true,
+  "official_episode_limit_400": true,
+  "first_action_matches_chunk": true,
+  "second_action_from_queue_without_forward": true,
+  "reset_clears_queue": true,
+  "strict_checkpoint_load": true,
+  "training_updates": 0
+}

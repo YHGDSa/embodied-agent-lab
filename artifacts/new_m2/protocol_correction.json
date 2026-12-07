@@ -1,0 +1,6 @@
+{
+  "error": "Custom evaluation used gym default 300 steps instead of official LeRobot AlohaEnv episode_length400",
+  "correction": "Use AlohaEnv.gym_kwargs unchanged; rerun full same50 seeds, retain all prior300step episodes",
+  "weights_or_model_changed": false,
+  "reason": "Direct source inspection of official environment factory"
+}

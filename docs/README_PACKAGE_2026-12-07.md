@@ -2,10 +2,10 @@
 
 当前状态已由用户确认，简化 M2 路线正式封存。
 
-**阶段展示成片：[播放 30 秒视频](artifacts/stage_showcase/embodied_stage_30s.mp4)**（静音、画内字幕）。
+**阶段展示成片：[播放 30 秒视频](../artifacts/stage_showcase/embodied_stage_30s.mp4)**（静音、画内字幕）。
 依次标明真实 DeepSeek API 旧契约录像、v2 独立评测数据卡、规则掉落失败与 M2 学习失败；
 v2 未触发恢复，不证明恢复收益。结尾明确 M2 学习闭环未通过、已封存、未进入部署优化。
-原片 640×480 按原像素嵌入信息画布；[逐段素材来源与验证记录](docs/STAGE_VIDEO_SOURCES_2026-12-07.md)。
+原片 640×480 按原像素嵌入信息画布；[逐段素材来源与验证记录](STAGE_VIDEO_SOURCES_2026-12-07.md)。
 
 | 阶段 | 已验证 | 尚未通过/边界 |
 | --- | --- | --- |
@@ -15,19 +15,19 @@ v2 未触发恢复，不证明恢复收益。结尾明确 M2 学习闭环未通�
 不再追加原 Transformer、历史 MLP或技能条件化简化路线训练，不扩采、不自动切换架构。
 正式 ACT 或其他路线须另行确定范围；不继续滚动试模型。历史产物、失败和遥测缺项均保留。
 
-阶段交付从 [交付索引与展示说明](docs/STAGE_DELIVERY_2026-12-06.md) 开始，包含报告、
+阶段交付从 [交付索引与展示说明](STAGE_DELIVERY_2026-12-06.md) 开始，包含报告、
 失败边界、M1原视频、展示讲稿及未完成项。
 
 关键报告：
 
-- [M1真实闭环与历史评测](docs/M1_EXECUTION_2026-12-06.md)
-- [M1完整规划契约独立验证](docs/M1_CONTRACT_VALIDATION_2026-12-06.md)
-- [M2 Pilot与原训练遥测缺项](docs/M2_PILOT_2026-12-06.md)
-- [M2固定权重诊断](docs/M2_DIAGNOSIS_2026-12-06.md) / [适配修正对照](docs/M2_ADAPTER_FIX_2026-12-06.md)
-- [M2两次训练止损](docs/M2_INTEGRATED_TRAINING_REPORT.md)
-- [技能条件化单次验收与封存](docs/M2_SKILL_CONDITIONED_REPORT.md)
+- [M1真实闭环与历史评测](M1_EXECUTION_2026-12-06.md)
+- [M1完整规划契约独立验证](M1_CONTRACT_VALIDATION_2026-12-06.md)
+- [M2 Pilot与原训练遥测缺项](M2_PILOT_2026-12-06.md)
+- [M2固定权重诊断](M2_DIAGNOSIS_2026-12-06.md) / [适配修正对照](M2_ADAPTER_FIX_2026-12-06.md)
+- [M2两次训练止损](M2_INTEGRATED_TRAINING_REPORT.md)
+- [技能条件化单次验收与封存](M2_SKILL_CONDITIONED_REPORT.md)
 
-[历史说明与运行命令](README_HISTORY_2026-12-06.md)仅供追溯，不是当前训练授权或待执行清单。
+[历史说明与运行命令](../README_HISTORY_2026-12-06.md)仅供追溯，不是当前训练授权或待执行清单。
 新阶段以用户另行确定的范围为准。
 
 ## 项目结构与运行
@@ -90,5 +90,5 @@ M2 测试使用包内现有数据和 checkpoint；所有历史训练命令仅供
 
 解压 ZIP，将 `Embodied_AGENT/` 内的文件作为仓库根目录提交；ZIP 是交付容器。
 包内 `.gitignore` 已保留随包交付的实验资产，只忽略本地环境、凭据、缓存和新演示输出。
-打包范围和隐私处理见 [公开导出说明](GITHUB_PACKAGE.md)。
+打包范围和隐私处理见 [公开导出说明](../GITHUB_PACKAGE.md)。
 

@@ -2,32 +2,128 @@
   "date": "2026-12-07",
   "kind": "public-source-and-existing-evidence",
   "experiments_rerun": false,
-  "source_artifact_files": 463,
-  "excluded_cache_files": 32,
+  "excluded": [
+    "local environments",
+    "third-party ACT checkpoint",
+    "dependency wheels/install logs",
+    "internal chat transcripts"
+  ],
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 95
+      "bytes": 544
     },
     {
       "path": "AGENTS.md",
-      "bytes": 1695
+      "bytes": 3102
     },
     {
       "path": "GITHUB_PACKAGE.md",
-      "bytes": 1221
+      "bytes": 1495
     },
     {
       "path": "README.md",
-      "bytes": 3691
+      "bytes": 5489
     },
     {
       "path": "README.zh-CN.md",
-      "bytes": 5383
+      "bytes": 4558
     },
     {
       "path": "README_HISTORY_2026-12-06.md",
       "bytes": 6850
+    },
+    {
+      "path": "artifacts/dual_module_showcase/act_failure_card.png",
+      "bytes": 80552
+    },
+    {
+      "path": "artifacts/dual_module_showcase/act_failure_preview.png",
+      "bytes": 127887
+    },
+    {
+      "path": "artifacts/dual_module_showcase/act_success_card.png",
+      "bytes": 76930
+    },
+    {
+      "path": "artifacts/dual_module_showcase/act_success_preview.png",
+      "bytes": 122277
+    },
+    {
+      "path": "artifacts/dual_module_showcase/conclusion_card.png",
+      "bytes": 114899
+    },
+    {
+      "path": "artifacts/dual_module_showcase/conclusion_preview.png",
+      "bytes": 114920
+    },
+    {
+      "path": "artifacts/dual_module_showcase/contact_sheet.jpg",
+      "bytes": 169324
+    },
+    {
+      "path": "artifacts/dual_module_showcase/delivery_validation.json",
+      "bytes": 191
+    },
+    {
+      "path": "artifacts/dual_module_showcase/embodied_dual_modules_45s.mp4",
+      "bytes": 2202100
+    },
+    {
+      "path": "artifacts/dual_module_showcase/encoded_18s.png",
+      "bytes": 178814
+    },
+    {
+      "path": "artifacts/dual_module_showcase/encoded_25s.png",
+      "bytes": 186058
+    },
+    {
+      "path": "artifacts/dual_module_showcase/encoded_34s.png",
+      "bytes": 205392
+    },
+    {
+      "path": "artifacts/dual_module_showcase/encoded_42s.png",
+      "bytes": 202290
+    },
+    {
+      "path": "artifacts/dual_module_showcase/encoded_5s.png",
+      "bytes": 211172
+    },
+    {
+      "path": "artifacts/dual_module_showcase/intro_card.png",
+      "bytes": 93637
+    },
+    {
+      "path": "artifacts/dual_module_showcase/intro_preview.png",
+      "bytes": 93658
+    },
+    {
+      "path": "artifacts/dual_module_showcase/m1_api_card.png",
+      "bytes": 81426
+    },
+    {
+      "path": "artifacts/dual_module_showcase/m1_api_preview.png",
+      "bytes": 152251
+    },
+    {
+      "path": "artifacts/dual_module_showcase/m1_data_card.png",
+      "bytes": 74357
+    },
+    {
+      "path": "artifacts/dual_module_showcase/m1_data_preview.png",
+      "bytes": 74379
+    },
+    {
+      "path": "artifacts/dual_module_showcase/manifest.json",
+      "bytes": 3268
+    },
+    {
+      "path": "artifacts/dual_module_showcase/metrics_card.png",
+      "bytes": 116514
+    },
+    {
+      "path": "artifacts/dual_module_showcase/metrics_preview.png",
+      "bytes": 116534
     },
     {
       "path": "artifacts/m1/contract_v2/development/checkpoint_12_1.json",
@@ -1834,6 +1930,878 @@
       "bytes": 489944
     },
     {
+      "path": "artifacts/m2_selection_research/source_metadata.json",
+      "bytes": 79987
+    },
+    {
+      "path": "artifacts/new_m2/README.md",
+      "bytes": 748
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/environment.json",
+      "bytes": 147
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/episodes.json",
+      "bytes": 6437
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/gpu_samples.jsonl",
+      "bytes": 27423
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/load.json",
+      "bytes": 619
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1000.jsonl",
+      "bytes": 246474
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1000.mp4",
+      "bytes": 256159
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1001.jsonl",
+      "bytes": 142612
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1001.mp4",
+      "bytes": 137547
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1002.jsonl",
+      "bytes": 170075
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1003.jsonl",
+      "bytes": 192946
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1004.jsonl",
+      "bytes": 188232
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1005.jsonl",
+      "bytes": 246012
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1006.jsonl",
+      "bytes": 171942
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1007.jsonl",
+      "bytes": 173164
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1008.jsonl",
+      "bytes": 175679
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1009.jsonl",
+      "bytes": 246831
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1010.jsonl",
+      "bytes": 246675
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1011.jsonl",
+      "bytes": 211850
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1012.jsonl",
+      "bytes": 190878
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1013.jsonl",
+      "bytes": 246592
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1014.jsonl",
+      "bytes": 179675
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1015.jsonl",
+      "bytes": 246747
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1016.jsonl",
+      "bytes": 178153
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1017.jsonl",
+      "bytes": 191557
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1018.jsonl",
+      "bytes": 195745
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1019.jsonl",
+      "bytes": 246549
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1020.jsonl",
+      "bytes": 246433
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1021.jsonl",
+      "bytes": 183917
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1022.jsonl",
+      "bytes": 183953
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1023.jsonl",
+      "bytes": 178994
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1024.jsonl",
+      "bytes": 247201
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1025.jsonl",
+      "bytes": 169807
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1026.jsonl",
+      "bytes": 247220
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1027.jsonl",
+      "bytes": 173959
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1028.jsonl",
+      "bytes": 246259
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1029.jsonl",
+      "bytes": 177290
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1030.jsonl",
+      "bytes": 246226
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1031.jsonl",
+      "bytes": 246996
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1032.jsonl",
+      "bytes": 172842
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1033.jsonl",
+      "bytes": 175922
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1034.jsonl",
+      "bytes": 185006
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1035.jsonl",
+      "bytes": 196462
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1036.jsonl",
+      "bytes": 178832
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1037.jsonl",
+      "bytes": 159257
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1038.jsonl",
+      "bytes": 199005
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1039.jsonl",
+      "bytes": 172038
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1040.jsonl",
+      "bytes": 181129
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1041.jsonl",
+      "bytes": 202651
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1042.jsonl",
+      "bytes": 157963
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1043.jsonl",
+      "bytes": 184878
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1044.jsonl",
+      "bytes": 170878
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1045.jsonl",
+      "bytes": 162347
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1046.jsonl",
+      "bytes": 246778
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1047.jsonl",
+      "bytes": 180385
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1048.jsonl",
+      "bytes": 182208
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/seed_1049.jsonl",
+      "bytes": 182803
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/started.json",
+      "bytes": 55
+    },
+    {
+      "path": "artifacts/new_m2/act/fp16/summary.json",
+      "bytes": 1385
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/environment.json",
+      "bytes": 147
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/episodes.json",
+      "bytes": 6442
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/gpu_samples.jsonl",
+      "bytes": 26803
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/load.json",
+      "bytes": 619
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1000.jsonl",
+      "bytes": 246516
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1000.mp4",
+      "bytes": 258119
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1001.jsonl",
+      "bytes": 144476
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1001.mp4",
+      "bytes": 139307
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1001.png",
+      "bytes": 45739
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1002.jsonl",
+      "bytes": 166403
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1003.jsonl",
+      "bytes": 194172
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1004.jsonl",
+      "bytes": 188258
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1005.jsonl",
+      "bytes": 246168
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1006.jsonl",
+      "bytes": 172592
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1007.jsonl",
+      "bytes": 173171
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1008.jsonl",
+      "bytes": 173752
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1009.jsonl",
+      "bytes": 246886
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1010.jsonl",
+      "bytes": 246659
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1011.jsonl",
+      "bytes": 195934
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1012.jsonl",
+      "bytes": 190999
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1013.jsonl",
+      "bytes": 246672
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1014.jsonl",
+      "bytes": 179649
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1015.jsonl",
+      "bytes": 246726
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1016.jsonl",
+      "bytes": 172005
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1017.jsonl",
+      "bytes": 190365
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1018.jsonl",
+      "bytes": 193374
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1019.jsonl",
+      "bytes": 246600
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1020.jsonl",
+      "bytes": 246582
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1021.jsonl",
+      "bytes": 182747
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1022.jsonl",
+      "bytes": 184107
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1023.jsonl",
+      "bytes": 179002
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1024.jsonl",
+      "bytes": 247238
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1025.jsonl",
+      "bytes": 169809
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1026.jsonl",
+      "bytes": 247150
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1027.jsonl",
+      "bytes": 175212
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1028.jsonl",
+      "bytes": 246331
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1029.jsonl",
+      "bytes": 177370
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1030.jsonl",
+      "bytes": 246337
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1031.jsonl",
+      "bytes": 247037
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1032.jsonl",
+      "bytes": 164858
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1033.jsonl",
+      "bytes": 175357
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1034.jsonl",
+      "bytes": 185032
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1035.jsonl",
+      "bytes": 195958
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1036.jsonl",
+      "bytes": 178228
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1037.jsonl",
+      "bytes": 158058
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1038.jsonl",
+      "bytes": 199014
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1039.jsonl",
+      "bytes": 172632
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1040.jsonl",
+      "bytes": 181073
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1041.jsonl",
+      "bytes": 195898
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1042.jsonl",
+      "bytes": 158018
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1043.jsonl",
+      "bytes": 188641
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1044.jsonl",
+      "bytes": 171601
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1045.jsonl",
+      "bytes": 162963
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1046.jsonl",
+      "bytes": 246900
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1047.jsonl",
+      "bytes": 180363
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1048.jsonl",
+      "bytes": 181555
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/seed_1049.jsonl",
+      "bytes": 183475
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/started.json",
+      "bytes": 55
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32/summary.json",
+      "bytes": 1386
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/episodes.json",
+      "bytes": 6456
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/gpu_samples.jsonl",
+      "bytes": 24593
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/load.json",
+      "bytes": 620
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1000.jsonl",
+      "bytes": 184986
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1000.mp4",
+      "bytes": 189852
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1001.jsonl",
+      "bytes": 144455
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1001.mp4",
+      "bytes": 139310
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1002.jsonl",
+      "bytes": 167033
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1003.jsonl",
+      "bytes": 184950
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1004.jsonl",
+      "bytes": 185149
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1005.jsonl",
+      "bytes": 184621
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1006.jsonl",
+      "bytes": 168863
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1007.jsonl",
+      "bytes": 173109
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1008.jsonl",
+      "bytes": 173794
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1009.jsonl",
+      "bytes": 185217
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1010.jsonl",
+      "bytes": 185076
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1011.jsonl",
+      "bytes": 184911
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1012.jsonl",
+      "bytes": 185401
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1013.jsonl",
+      "bytes": 185079
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1014.jsonl",
+      "bytes": 179607
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1015.jsonl",
+      "bytes": 185043
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1016.jsonl",
+      "bytes": 178194
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1017.jsonl",
+      "bytes": 185443
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1018.jsonl",
+      "bytes": 185398
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1019.jsonl",
+      "bytes": 185008
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1020.jsonl",
+      "bytes": 184905
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1021.jsonl",
+      "bytes": 182735
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1022.jsonl",
+      "bytes": 184055
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1023.jsonl",
+      "bytes": 178997
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1024.jsonl",
+      "bytes": 185603
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1025.jsonl",
+      "bytes": 169769
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1026.jsonl",
+      "bytes": 185427
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1027.jsonl",
+      "bytes": 175230
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1028.jsonl",
+      "bytes": 184758
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1029.jsonl",
+      "bytes": 177402
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1030.jsonl",
+      "bytes": 184702
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1031.jsonl",
+      "bytes": 185355
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1032.jsonl",
+      "bytes": 164841
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1033.jsonl",
+      "bytes": 175362
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1034.jsonl",
+      "bytes": 184976
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1035.jsonl",
+      "bytes": 185498
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1036.jsonl",
+      "bytes": 178181
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1037.jsonl",
+      "bytes": 158039
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1038.jsonl",
+      "bytes": 185461
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1039.jsonl",
+      "bytes": 172670
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1040.jsonl",
+      "bytes": 181104
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1041.jsonl",
+      "bytes": 185407
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1042.jsonl",
+      "bytes": 158045
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1043.jsonl",
+      "bytes": 185541
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1044.jsonl",
+      "bytes": 172168
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1045.jsonl",
+      "bytes": 162948
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1046.jsonl",
+      "bytes": 185263
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1047.jsonl",
+      "bytes": 180383
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1048.jsonl",
+      "bytes": 181602
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/seed_1049.jsonl",
+      "bytes": 183408
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/started.json",
+      "bytes": 55
+    },
+    {
+      "path": "artifacts/new_m2/act/fp32_protocol300_invalid/summary.json",
+      "bytes": 1388
+    },
+    {
+      "path": "artifacts/new_m2/act/micro/environment.json",
+      "bytes": 147
+    },
+    {
+      "path": "artifacts/new_m2/act/micro/gpu_samples.jsonl",
+      "bytes": 2896
+    },
+    {
+      "path": "artifacts/new_m2/act/micro/load.json",
+      "bytes": 620
+    },
+    {
+      "path": "artifacts/new_m2/act/micro/outputs.npz",
+      "bytes": 4879436
+    },
+    {
+      "path": "artifacts/new_m2/act/micro/started.json",
+      "bytes": 55
+    },
+    {
+      "path": "artifacts/new_m2/act/micro/summary.json",
+      "bytes": 1531
+    },
+    {
+      "path": "artifacts/new_m2/act/observations.npz",
+      "bytes": 174682
+    },
+    {
+      "path": "artifacts/new_m2/act/paced/environment.json",
+      "bytes": 147
+    },
+    {
+      "path": "artifacts/new_m2/act/paced/episodes.json",
+      "bytes": 132
+    },
+    {
+      "path": "artifacts/new_m2/act/paced/gpu_samples.jsonl",
+      "bytes": 2226
+    },
+    {
+      "path": "artifacts/new_m2/act/paced/load.json",
+      "bytes": 618
+    },
+    {
+      "path": "artifacts/new_m2/act/paced/seed_1000.jsonl",
+      "bytes": 246501
+    },
+    {
+      "path": "artifacts/new_m2/act/paced/started.json",
+      "bytes": 56
+    },
+    {
+      "path": "artifacts/new_m2/act/paced/summary.json",
+      "bytes": 1350
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/episodes.json",
+      "bytes": 1297
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/gpu_samples.jsonl",
+      "bytes": 5109
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/load.json",
+      "bytes": 619
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/seed_9000.jsonl",
+      "bytes": 185294
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/seed_9001.jsonl",
+      "bytes": 185347
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/seed_9002.jsonl",
+      "bytes": 185190
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/seed_9003.jsonl",
+      "bytes": 176136
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/seed_9004.jsonl",
+      "bytes": 172635
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/seed_9005.jsonl",
+      "bytes": 173527
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/seed_9006.jsonl",
+      "bytes": 150641
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/seed_9007.jsonl",
+      "bytes": 159306
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/seed_9008.jsonl",
+      "bytes": 185325
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/seed_9009.jsonl",
+      "bytes": 145971
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/started.json",
+      "bytes": 55
+    },
+    {
+      "path": "artifacts/new_m2/act/smoke/summary.json",
+      "bytes": 1377
+    },
+    {
+      "path": "artifacts/new_m2/artifact_validation.json",
+      "bytes": 414
+    },
+    {
+      "path": "artifacts/new_m2/budget.json",
+      "bytes": 493
+    },
+    {
+      "path": "artifacts/new_m2/checkpoint_header.json",
+      "bytes": 43069
+    },
+    {
+      "path": "artifacts/new_m2/checkpoint_source.json",
+      "bytes": 200
+    },
+    {
+      "path": "artifacts/new_m2/contract_checks.json",
+      "bytes": 267
+    },
+    {
+      "path": "artifacts/new_m2/environment_issue.json",
+      "bytes": 305
+    },
+    {
+      "path": "artifacts/new_m2/measurement_notes.json",
+      "bytes": 648
+    },
+    {
+      "path": "artifacts/new_m2/protocol_correction.json",
+      "bytes": 342
+    },
+    {
+      "path": "artifacts/new_m2/run_started.json",
+      "bytes": 233
+    },
+    {
+      "path": "artifacts/new_m2/sim_smoke.json",
+      "bytes": 295
+    },
+    {
+      "path": "artifacts/new_m2/sim_smoke.png",
+      "bytes": 21776
+    },
+    {
+      "path": "artifacts/new_m2/summary.json",
+      "bytes": 10444
+    },
+    {
+      "path": "artifacts/new_m2/tradeoff.png",
+      "bytes": 68666
+    },
+    {
       "path": "artifacts/smoke/frame.png",
       "bytes": 29987
     },
@@ -1887,19 +2855,35 @@
     },
     {
       "path": "docs/AGY_M2_BRIEF_2026-12-06.md",
-      "bytes": 2803
+      "bytes": 2842
+    },
+    {
+      "path": "docs/AGY_NEW_M2_REVIEW_2026-12-07.md",
+      "bytes": 4294
     },
     {
       "path": "docs/AGY_STAGE_ASSESSMENT_2026-12-06.md",
-      "bytes": 7969
+      "bytes": 8042
     },
     {
       "path": "docs/AGY_VIDEO_BRIEF_2026-12-07.txt",
       "bytes": 22950
     },
     {
+      "path": "docs/DELIVERY_INDEX_2026-12-07.md",
+      "bytes": 6230
+    },
+    {
+      "path": "docs/DUAL_MODULE_VIDEO_SOURCES_2026-12-07.md",
+      "bytes": 3245
+    },
+    {
       "path": "docs/EMBODIED_AI_HANDOFF_2026-12-06.md",
       "bytes": 6369
+    },
+    {
+      "path": "docs/GITHUB_MEDIA_SOURCES_2026-12-07.md",
+      "bytes": 3523
     },
     {
       "path": "docs/M1_CONTRACT_VALIDATION_2026-12-06.md",
@@ -1919,7 +2903,7 @@
     },
     {
       "path": "docs/M2_INTEGRATED_NEXT_RUN.md",
-      "bytes": 8008
+      "bytes": 8121
     },
     {
       "path": "docs/M2_INTEGRATED_TRAINING_REPORT.md",
@@ -1931,7 +2915,7 @@
     },
     {
       "path": "docs/M2_SKILL_CONDITIONED_DECISION.md",
-      "bytes": 5401
+      "bytes": 5468
     },
     {
       "path": "docs/M2_SKILL_CONDITIONED_REPORT.md",
@@ -1942,20 +2926,68 @@
       "bytes": 7908
     },
     {
+      "path": "docs/NEW_M2_ACT_RESULTS_2026-12-07.md",
+      "bytes": 9267
+    },
+    {
+      "path": "docs/NEW_M2_SELECTION_PLAN_2026-12-07.md",
+      "bytes": 19254
+    },
+    {
       "path": "docs/PROJECT_PLAN_2026-12-06.md",
       "bytes": 10509
     },
     {
       "path": "docs/README_PACKAGE_2026-12-07.md",
-      "bytes": 4980
+      "bytes": 5007
     },
     {
       "path": "docs/STAGE_DELIVERY_2026-12-06.md",
-      "bytes": 6442
+      "bytes": 6524
     },
     {
       "path": "docs/STAGE_VIDEO_SOURCES_2026-12-07.md",
       "bytes": 5771
+    },
+    {
+      "path": "docs/media/act_failure.gif",
+      "bytes": 1915065
+    },
+    {
+      "path": "docs/media/act_failure.mp4",
+      "bytes": 258119
+    },
+    {
+      "path": "docs/media/act_failure_preview.png",
+      "bytes": 30789
+    },
+    {
+      "path": "docs/media/act_success.gif",
+      "bytes": 1043609
+    },
+    {
+      "path": "docs/media/act_success.mp4",
+      "bytes": 139307
+    },
+    {
+      "path": "docs/media/act_success_preview.png",
+      "bytes": 30549
+    },
+    {
+      "path": "docs/media/m1_deepseek.gif",
+      "bytes": 2772731
+    },
+    {
+      "path": "docs/media/m1_deepseek.mp4",
+      "bytes": 91893
+    },
+    {
+      "path": "docs/media/m1_deepseek_preview.png",
+      "bytes": 54250
+    },
+    {
+      "path": "docs/media/manifest.json",
+      "bytes": 1940
     },
     {
       "path": "embodied/__init__.py",
@@ -1994,16 +3026,32 @@
       "bytes": 606
     },
     {
+      "path": "requirements-new-m2-lock.txt",
+      "bytes": 2269
+    },
+    {
       "path": "requirements-sim-lock.txt",
       "bytes": 371
     },
     {
       "path": "requirements-sim.txt",
-      "bytes": 160
+      "bytes": 167
+    },
+    {
+      "path": "scripts/build_dual_module_showcase.py",
+      "bytes": 10855
+    },
+    {
+      "path": "scripts/build_github_media.py",
+      "bytes": 2834
     },
     {
       "path": "scripts/build_stage_showcase.py",
-      "bytes": 9940
+      "bytes": 10107
+    },
+    {
+      "path": "scripts/check_new_m2_contract.py",
+      "bytes": 1698
     },
     {
       "path": "scripts/collect_m2_pilot.py",
@@ -2030,8 +3078,20 @@
       "bytes": 8480
     },
     {
+      "path": "scripts/new_m2_fetch.py",
+      "bytes": 1409
+    },
+    {
+      "path": "scripts/new_m2_sim_smoke.py",
+      "bytes": 996
+    },
+    {
       "path": "scripts/package_github.py",
-      "bytes": 9910
+      "bytes": 1387
+    },
+    {
+      "path": "scripts/plot_new_m2.py",
+      "bytes": 1162
     },
     {
       "path": "scripts/run_m1.py",
@@ -2046,12 +3106,20 @@
       "bytes": 10991
     },
     {
+      "path": "scripts/run_new_m2_act.py",
+      "bytes": 12078
+    },
+    {
       "path": "scripts/secure_deepseek.py",
       "bytes": 3352
     },
     {
       "path": "scripts/smoke_sim.py",
-      "bytes": 2374
+      "bytes": 2437
+    },
+    {
+      "path": "scripts/summarize_new_m2.py",
+      "bytes": 2774
     },
     {
       "path": "scripts/train_m2_pilot.py",
@@ -2060,6 +3128,10 @@
     {
       "path": "scripts/validate_contract.py",
       "bytes": 10294
+    },
+    {
+      "path": "scripts/validate_new_m2_artifacts.py",
+      "bytes": 1873
     },
     {
       "path": "tests/test_api.py",
@@ -2101,6 +3173,5 @@
       "path": "tests/test_online.py",
       "bytes": 2742
     }
-  ],
-  "presentation_note": "2026-12-07: named Embodied Agent Lab; bilingual README added; original README retained in docs/README_PACKAGE_2026-12-07.md. Experiment assets unchanged. GIF preview added to both language homepages from the existing showcase MP4."
+  ]
 }

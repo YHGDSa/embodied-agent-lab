@@ -1,0 +1,16 @@
+{
+  "normalization_buffers_finite": {
+    "normalize_inputs.buffer_observation_images_top.mean": true,
+    "normalize_inputs.buffer_observation_images_top.std": true,
+    "normalize_inputs.buffer_observation_state.mean": true,
+    "normalize_inputs.buffer_observation_state.std": true,
+    "normalize_targets.buffer_action.mean": true,
+    "normalize_targets.buffer_action.std": true,
+    "unnormalize_outputs.buffer_action.mean": true,
+    "unnormalize_outputs.buffer_action.std": true
+  },
+  "parameter_count": 51613672,
+  "strict_load": true,
+  "torch": "2.7.1+cu128",
+  "load_s": 0.4071803092956543
+}

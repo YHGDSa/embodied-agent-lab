@@ -1,0 +1,1 @@
+{"issue":"LeRobot dependency installation stopped on truncated pyarrow-26.0.1 wheel (8.4/29MB)","stage":"dependency download, before policy execution","action":"One package-download recovery: isolated pip upgrade, pinned pyarrow20/opencv4.11 for compatible stable wheels","policy_rollouts_started":false}

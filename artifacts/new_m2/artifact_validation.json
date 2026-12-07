@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "counts": {
+    "fp32": {
+      "episodes": 50,
+      "steps": 16024,
+      "network_forwards": 174,
+      "queue_pops": 15850
+    },
+    "fp16": {
+      "episodes": 50,
+      "steps": 16089,
+      "network_forwards": 173,
+      "queue_pops": 15916
+    }
+  },
+  "paired_micro_outputs_shape": [
+    500,
+    1,
+    100,
+    14
+  ],
+  "invalid_protocol_preserved": true
+}
