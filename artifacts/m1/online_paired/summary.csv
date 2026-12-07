@@ -1,0 +1,25 @@
+﻿seed,group,recovery,success,first_plan_success,entered_recovery,steps,api_calls,api_wait_seconds,total_tokens,prompt_tokens,completion_tokens,unknown_usage_calls,failure_category,failure_reason,fault_injected
+0,normal,False,False,False,False,15,1,5.05798870000217,305,290,15,0,physical_or_execution,terminal physical verification failed,False
+0,normal,True,False,False,True,17,3,14.984910999999556,926,881,45,0,physical_or_execution,terminal physical verification failed,False
+1,normal,False,False,False,False,13,1,4.886851899998874,306,291,15,0,physical_or_execution,terminal physical verification failed,False
+1,normal,True,False,False,True,15,3,21.949807000000874,929,884,45,0,physical_or_execution,terminal physical verification failed,False
+2,normal,False,False,False,False,14,1,4.91171839999879,306,291,15,0,physical_or_execution,terminal physical verification failed,False
+2,normal,True,True,False,True,133,3,32.05357059999733,999,882,117,0,,,False
+3,normal,False,False,False,False,14,1,5.048681799999031,305,290,15,0,physical_or_execution,terminal physical verification failed,False
+3,normal,True,True,False,True,135,2,10.171831700001349,669,586,83,0,,,False
+4,normal,False,False,False,False,14,1,4.8939509999981965,306,291,15,0,physical_or_execution,terminal physical verification failed,False
+4,normal,True,False,False,True,16,3,15.068219800003135,928,883,45,0,physical_or_execution,terminal physical verification failed,False
+5,normal,False,False,False,False,14,1,5.00671400000283,306,291,15,0,physical_or_execution,terminal physical verification failed,False
+5,normal,True,False,False,True,16,3,14.891014799999539,927,882,45,0,physical_or_execution,terminal physical verification failed,False
+6,drop_after_lift,False,False,False,False,14,1,5.051827899998898,305,290,15,0,physical_or_execution,terminal physical verification failed,False
+6,drop_after_lift,True,False,False,True,78,3,15.220218699996622,979,881,98,0,physical_or_execution,physical verification failed: lift,True
+7,drop_after_lift,False,False,False,False,13,1,4.8823365999996895,306,291,15,0,physical_or_execution,terminal physical verification failed,False
+7,drop_after_lift,True,False,False,True,78,3,15.458544999994047,980,882,98,0,physical_or_execution,physical verification failed: lift,True
+8,drop_after_lift,False,False,False,False,14,1,4.950704099999712,306,291,15,0,physical_or_execution,terminal physical verification failed,False
+8,drop_after_lift,True,False,False,True,16,3,28.988407999997435,928,883,45,0,physical_or_execution,terminal physical verification failed,False
+9,drop_after_lift,False,False,False,False,14,1,10.531926100000419,306,291,15,0,physical_or_execution,terminal physical verification failed,False
+9,drop_after_lift,True,False,False,True,78,3,25.982450799998333,939,884,55,0,physical_or_execution,physical verification failed: lift,True
+10,drop_after_lift,False,False,False,False,15,1,4.8978956999999355,306,291,15,0,physical_or_execution,terminal physical verification failed,False
+10,drop_after_lift,True,False,False,True,17,3,14.994246300000668,930,885,45,0,physical_or_execution,terminal physical verification failed,False
+11,drop_after_lift,False,False,False,False,13,1,4.899943599997641,306,291,15,0,physical_or_execution,terminal physical verification failed,False
+11,drop_after_lift,True,True,False,True,198,3,15.420928799998364,1036,885,151,0,,,True

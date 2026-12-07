@@ -1,0 +1,194 @@
+[
+  {
+    "attempt": "A",
+    "group": "train",
+    "successes": 0,
+    "episodes": 16,
+    "steps": 9600,
+    "rollout_wall_seconds": 28.46352939999997,
+    "failure_reasons": {
+      "never_lifted": 16
+    },
+    "training_final_metrics": {
+      "step": 5000,
+      "first_raw_mae": 0.014070374891161919,
+      "lift_first_z_mae": 0.7184885740280151,
+      "future_raw_mae": 0.05262894928455353
+    },
+    "training_telemetry": {
+      "status": "max_steps",
+      "completed_steps": 5000,
+      "data_loading_seconds": 1.3233036999990873,
+      "train_and_train_checks_wall_seconds": 26.97519319999992,
+      "synchronized_optimizer_seconds": 25.482399099964823,
+      "allocated_peak_mib": 42.46484375,
+      "reserved_peak_mib": 60.0,
+      "nvidia_before_mib": 4595,
+      "nvidia_max_sampled_mib": 4802,
+      "checkpoint_reload_error": 0.0,
+      "remaining_budget_seconds": 1173.0307149999971
+    },
+    "config": {
+      "attempt": "A",
+      "history": false,
+      "input": 28,
+      "K": 8,
+      "H": 1,
+      "seed": 0,
+      "max_steps": 5000,
+      "batch": 128,
+      "loss": ".7 first masked L1 + .3 future masked L1, normalized action space",
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "schedule": "cosine",
+      "clip": 1,
+      "torch": "2.11.0+cu128",
+      "train_episodes": 16,
+      "parameters": 270468
+    }
+  },
+  {
+    "attempt": "A",
+    "group": "validation",
+    "successes": 0,
+    "episodes": 4,
+    "steps": 2400,
+    "rollout_wall_seconds": 7.256226099998457,
+    "failure_reasons": {
+      "never_lifted": 4
+    },
+    "training_final_metrics": {
+      "step": 5000,
+      "first_raw_mae": 0.014070374891161919,
+      "lift_first_z_mae": 0.7184885740280151,
+      "future_raw_mae": 0.05262894928455353
+    },
+    "training_telemetry": {
+      "status": "max_steps",
+      "completed_steps": 5000,
+      "data_loading_seconds": 1.3233036999990873,
+      "train_and_train_checks_wall_seconds": 26.97519319999992,
+      "synchronized_optimizer_seconds": 25.482399099964823,
+      "allocated_peak_mib": 42.46484375,
+      "reserved_peak_mib": 60.0,
+      "nvidia_before_mib": 4595,
+      "nvidia_max_sampled_mib": 4802,
+      "checkpoint_reload_error": 0.0,
+      "remaining_budget_seconds": 1173.0307149999971
+    },
+    "config": {
+      "attempt": "A",
+      "history": false,
+      "input": 28,
+      "K": 8,
+      "H": 1,
+      "seed": 0,
+      "max_steps": 5000,
+      "batch": 128,
+      "loss": ".7 first masked L1 + .3 future masked L1, normalized action space",
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "schedule": "cosine",
+      "clip": 1,
+      "torch": "2.11.0+cu128",
+      "train_episodes": 16,
+      "parameters": 270468
+    }
+  },
+  {
+    "attempt": "B_history",
+    "group": "train",
+    "successes": 0,
+    "episodes": 16,
+    "steps": 9600,
+    "rollout_wall_seconds": 23.110482500003855,
+    "failure_reasons": {
+      "never_lifted": 16
+    },
+    "training_final_metrics": {
+      "step": 5000,
+      "first_raw_mae": 0.017325548455119133,
+      "lift_first_z_mae": 0.7180322408676147,
+      "future_raw_mae": 0.03557635471224785
+    },
+    "training_telemetry": {
+      "status": "max_steps",
+      "completed_steps": 5000,
+      "data_loading_seconds": 0.12348019999990356,
+      "train_and_train_checks_wall_seconds": 10.10779679999905,
+      "synchronized_optimizer_seconds": 9.051689700045245,
+      "allocated_peak_mib": 23.76806640625,
+      "reserved_peak_mib": 50.0,
+      "nvidia_before_mib": 4643,
+      "nvidia_max_sampled_mib": 4647,
+      "checkpoint_reload_error": 0.0,
+      "remaining_budget_seconds": 1126.4625610999974
+    },
+    "config": {
+      "attempt": "B_history",
+      "history": true,
+      "input": 60,
+      "K": 8,
+      "H": 1,
+      "seed": 0,
+      "max_steps": 5000,
+      "batch": 128,
+      "loss": ".7 first masked L1 + .3 future masked L1, normalized action space",
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "schedule": "cosine",
+      "clip": 1,
+      "torch": "2.11.0+cu128",
+      "train_episodes": 16,
+      "parameters": 89632
+    }
+  },
+  {
+    "attempt": "B_history",
+    "group": "validation",
+    "successes": 0,
+    "episodes": 4,
+    "steps": 2400,
+    "rollout_wall_seconds": 6.122444400003587,
+    "failure_reasons": {
+      "never_lifted": 4
+    },
+    "training_final_metrics": {
+      "step": 5000,
+      "first_raw_mae": 0.017325548455119133,
+      "lift_first_z_mae": 0.7180322408676147,
+      "future_raw_mae": 0.03557635471224785
+    },
+    "training_telemetry": {
+      "status": "max_steps",
+      "completed_steps": 5000,
+      "data_loading_seconds": 0.12348019999990356,
+      "train_and_train_checks_wall_seconds": 10.10779679999905,
+      "synchronized_optimizer_seconds": 9.051689700045245,
+      "allocated_peak_mib": 23.76806640625,
+      "reserved_peak_mib": 50.0,
+      "nvidia_before_mib": 4643,
+      "nvidia_max_sampled_mib": 4647,
+      "checkpoint_reload_error": 0.0,
+      "remaining_budget_seconds": 1126.4625610999974
+    },
+    "config": {
+      "attempt": "B_history",
+      "history": true,
+      "input": 60,
+      "K": 8,
+      "H": 1,
+      "seed": 0,
+      "max_steps": 5000,
+      "batch": 128,
+      "loss": ".7 first masked L1 + .3 future masked L1, normalized action space",
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "schedule": "cosine",
+      "clip": 1,
+      "torch": "2.11.0+cu128",
+      "train_episodes": 16,
+      "parameters": 89632
+    }
+  }
+]

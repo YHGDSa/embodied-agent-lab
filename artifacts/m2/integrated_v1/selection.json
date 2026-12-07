@@ -1,0 +1,7 @@
+{
+  "selected": "A",
+  "train_successes": 0,
+  "validation_successes": 0,
+  "qualified_for_unseen": false,
+  "rule": "train success, validation success, lower train first-action MAE; stable tie A"
+}

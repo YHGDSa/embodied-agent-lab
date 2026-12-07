@@ -1,0 +1,92 @@
+{
+  "development": {
+    "groups": [
+      {
+        "group": "normal",
+        "recovery": true,
+        "episodes": 4,
+        "successes": 4,
+        "first_plan_successes": 4,
+        "entered_recovery": 0,
+        "recovery_successes": 0,
+        "steps": 534,
+        "api_calls": 4,
+        "api_wait_seconds": 20.168138099998032,
+        "total_tokens": 2878,
+        "unknown_usage_calls": 0,
+        "faults_injected": 0,
+        "recovery_requests": 0
+      }
+    ],
+    "first_plan_action_distribution": {
+      "approach -> pick -> lift -> move_to_goal -> release -> home": 4
+    },
+    "failure_reasons": {},
+    "planning_calls": 4,
+    "discovery_calls": 1,
+    "discovery_wait_seconds": 4.7619528000032005,
+    "finish_reasons": {
+      "stop": 4
+    },
+    "parse_results": {
+      "valid_json": 4
+    },
+    "prompt_versions": {
+      "m1-full-remaining-v2": 4
+    }
+  },
+  "evaluation": {
+    "groups": [
+      {
+        "group": "normal",
+        "recovery": false,
+        "episodes": 12,
+        "successes": 12,
+        "first_plan_successes": 12,
+        "entered_recovery": 0,
+        "recovery_successes": 0,
+        "steps": 1602,
+        "api_calls": 12,
+        "api_wait_seconds": 106.48210629998721,
+        "total_tokens": 8634,
+        "unknown_usage_calls": 0,
+        "faults_injected": 0,
+        "recovery_requests": 0
+      },
+      {
+        "group": "normal",
+        "recovery": true,
+        "episodes": 12,
+        "successes": 12,
+        "first_plan_successes": 12,
+        "entered_recovery": 0,
+        "recovery_successes": 0,
+        "steps": 1602,
+        "api_calls": 12,
+        "api_wait_seconds": 85.20088889999897,
+        "total_tokens": 8634,
+        "unknown_usage_calls": 0,
+        "faults_injected": 0,
+        "recovery_requests": 0
+      }
+    ],
+    "first_plan_action_distribution": {
+      "approach -> pick -> lift -> move_to_goal -> release -> home": 24
+    },
+    "failure_reasons": {},
+    "planning_calls": 24,
+    "discovery_calls": 1,
+    "discovery_wait_seconds": 7.626950800000486,
+    "finish_reasons": {
+      "stop": 24
+    },
+    "parse_results": {
+      "valid_json": 24
+    },
+    "prompt_versions": {
+      "m1-full-remaining-v2": 24
+    },
+    "paired_initial_states_equal": true
+  },
+  "total_planning_calls": 28
+}

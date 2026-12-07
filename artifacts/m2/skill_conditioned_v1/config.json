@@ -1,0 +1,63 @@
+{
+  "model": "skill-conditioned State-Chunk Transformer",
+  "input": 34,
+  "K": 8,
+  "primary_H": 1,
+  "secondary_H": 4,
+  "seed": 0,
+  "batch": 128,
+  "steps": 5000,
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "schedule": "cosine",
+  "grad_clip": 1,
+  "early_stop_train_first_raw_mae_lt": 0.03,
+  "early_stop_train_lift_first_z_mae_lt": 0.12,
+  "check_every": 250,
+  "skill_sampling": "uniform skill then uniform frame within skill, train only",
+  "runtime_plan": [
+    "approach",
+    "pick",
+    "lift",
+    "move_to_goal",
+    "release",
+    "home"
+  ],
+  "oracle": "M1 subgoal physical predicates, home<.02; 100 steps each; 600 task",
+  "future_chunks_crossing_skill": 560,
+  "train_frames": 2102,
+  "skill_counts": {
+    "0": 215,
+    "1": 476,
+    "2": 208,
+    "3": 432,
+    "4": 384,
+    "5": 387
+  },
+  "future_skill_input": false,
+  "train_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+  ],
+  "development_seeds": [
+    116,
+    117,
+    118,
+    119
+  ],
+  "torch": "2.11.0+cu128"
+}

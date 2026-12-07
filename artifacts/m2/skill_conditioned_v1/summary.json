@@ -1,0 +1,88 @@
+[
+  {
+    "group": "train",
+    "episodes": 16,
+    "successes": 0,
+    "steps": 1870,
+    "wall_seconds": 6.826786400008132,
+    "first_failures": {
+      "pick": 13,
+      "approach": 3
+    },
+    "skills": [
+      {
+        "skill": "approach",
+        "entered": 16,
+        "completed": 13
+      },
+      {
+        "skill": "pick",
+        "entered": 13,
+        "completed": 0
+      },
+      {
+        "skill": "lift",
+        "entered": 0,
+        "completed": 0
+      },
+      {
+        "skill": "move_to_goal",
+        "entered": 0,
+        "completed": 0
+      },
+      {
+        "skill": "release",
+        "entered": 0,
+        "completed": 0
+      },
+      {
+        "skill": "home",
+        "entered": 0,
+        "completed": 0
+      }
+    ]
+  },
+  {
+    "group": "validation",
+    "episodes": 4,
+    "successes": 0,
+    "steps": 435,
+    "wall_seconds": 1.565486299987242,
+    "first_failures": {
+      "pick": 1,
+      "approach": 3
+    },
+    "skills": [
+      {
+        "skill": "approach",
+        "entered": 4,
+        "completed": 1
+      },
+      {
+        "skill": "pick",
+        "entered": 1,
+        "completed": 0
+      },
+      {
+        "skill": "lift",
+        "entered": 0,
+        "completed": 0
+      },
+      {
+        "skill": "move_to_goal",
+        "entered": 0,
+        "completed": 0
+      },
+      {
+        "skill": "release",
+        "entered": 0,
+        "completed": 0
+      },
+      {
+        "skill": "home",
+        "entered": 0,
+        "completed": 0
+      }
+    ]
+  }
+]

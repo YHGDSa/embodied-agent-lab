@@ -1,0 +1,102 @@
+{
+  "learned_steps": 240,
+  "windows_completed": 12,
+  "probes": [
+    {
+      "seed": 100,
+      "phase": "pick",
+      "start": 22,
+      "max_learned_steps": 20,
+      "prefix_max_obs_error": 0.0,
+      "learned_steps": 20
+    },
+    {
+      "seed": 100,
+      "phase": "lift",
+      "start": 42,
+      "max_learned_steps": 20,
+      "prefix_max_obs_error": 0.0,
+      "learned_steps": 20
+    },
+    {
+      "seed": 100,
+      "phase": "release",
+      "start": 83,
+      "max_learned_steps": 20,
+      "prefix_max_obs_error": 0.0,
+      "learned_steps": 20
+    },
+    {
+      "seed": 101,
+      "phase": "pick",
+      "start": 23,
+      "max_learned_steps": 20,
+      "prefix_max_obs_error": 0.0,
+      "learned_steps": 20
+    },
+    {
+      "seed": 101,
+      "phase": "lift",
+      "start": 43,
+      "max_learned_steps": 20,
+      "prefix_max_obs_error": 0.0,
+      "learned_steps": 20
+    },
+    {
+      "seed": 101,
+      "phase": "release",
+      "start": 79,
+      "max_learned_steps": 20,
+      "prefix_max_obs_error": 0.0,
+      "learned_steps": 20
+    },
+    {
+      "seed": 102,
+      "phase": "pick",
+      "start": 22,
+      "max_learned_steps": 20,
+      "prefix_max_obs_error": 0.0,
+      "learned_steps": 20
+    },
+    {
+      "seed": 102,
+      "phase": "lift",
+      "start": 42,
+      "max_learned_steps": 20,
+      "prefix_max_obs_error": 0.0,
+      "learned_steps": 20
+    },
+    {
+      "seed": 102,
+      "phase": "release",
+      "start": 83,
+      "max_learned_steps": 20,
+      "prefix_max_obs_error": 0.0,
+      "learned_steps": 20
+    },
+    {
+      "seed": 103,
+      "phase": "pick",
+      "start": 23,
+      "max_learned_steps": 20,
+      "prefix_max_obs_error": 0.0,
+      "learned_steps": 20
+    },
+    {
+      "seed": 103,
+      "phase": "lift",
+      "start": 43,
+      "max_learned_steps": 20,
+      "prefix_max_obs_error": 0.0,
+      "learned_steps": 20
+    },
+    {
+      "seed": 103,
+      "phase": "release",
+      "start": 85,
+      "max_learned_steps": 20,
+      "prefix_max_obs_error": 0.0,
+      "learned_steps": 20
+    }
+  ]
+}

@@ -1,0 +1,2102 @@
+{
+  "date": "2026-12-07",
+  "kind": "public-source-and-existing-evidence",
+  "experiments_rerun": false,
+  "source_artifact_files": 463,
+  "excluded_cache_files": 32,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 95
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1695
+    },
+    {
+      "path": "artifacts/m1/contract_v2/development/checkpoint_12_1.json",
+      "bytes": 8753
+    },
+    {
+      "path": "artifacts/m1/contract_v2/development/checkpoint_13_1.json",
+      "bytes": 8762
+    },
+    {
+      "path": "artifacts/m1/contract_v2/development/checkpoint_14_1.json",
+      "bytes": 8759
+    },
+    {
+      "path": "artifacts/m1/contract_v2/development/checkpoint_15_1.json",
+      "bytes": 8760
+    },
+    {
+      "path": "artifacts/m1/contract_v2/development/discovery.jsonl",
+      "bytes": 86
+    },
+    {
+      "path": "artifacts/m1/contract_v2/development/episode_12_1.json",
+      "bytes": 9040
+    },
+    {
+      "path": "artifacts/m1/contract_v2/development/episode_13_1.json",
+      "bytes": 9049
+    },
+    {
+      "path": "artifacts/m1/contract_v2/development/episode_14_1.json",
+      "bytes": 9046
+    },
+    {
+      "path": "artifacts/m1/contract_v2/development/episode_15_1.json",
+      "bytes": 9047
+    },
+    {
+      "path": "artifacts/m1/contract_v2/development/protocol.json",
+      "bytes": 2794
+    },
+    {
+      "path": "artifacts/m1/contract_v2/development/summary.csv",
+      "bytes": 521
+    },
+    {
+      "path": "artifacts/m1/contract_v2/development/summary.json",
+      "bytes": 5881
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_16_0.json",
+      "bytes": 8758
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_16_1.json",
+      "bytes": 8757
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_17_0.json",
+      "bytes": 8765
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_17_1.json",
+      "bytes": 8764
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_18_0.json",
+      "bytes": 8760
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_18_1.json",
+      "bytes": 8759
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_19_0.json",
+      "bytes": 8764
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_19_1.json",
+      "bytes": 8764
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_20_0.json",
+      "bytes": 8764
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_20_1.json",
+      "bytes": 8764
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_21_0.json",
+      "bytes": 8761
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_21_1.json",
+      "bytes": 8762
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_22_0.json",
+      "bytes": 8754
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_22_1.json",
+      "bytes": 8753
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_23_0.json",
+      "bytes": 8766
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_23_1.json",
+      "bytes": 8765
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_24_0.json",
+      "bytes": 8751
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_24_1.json",
+      "bytes": 8749
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_25_0.json",
+      "bytes": 8763
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_25_1.json",
+      "bytes": 8763
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_26_0.json",
+      "bytes": 8760
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_26_1.json",
+      "bytes": 8758
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_27_0.json",
+      "bytes": 8759
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/checkpoint_27_1.json",
+      "bytes": 8758
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/discovery.jsonl",
+      "bytes": 85
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_16_0.json",
+      "bytes": 9045
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_16_1.json",
+      "bytes": 9044
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_17_0.json",
+      "bytes": 9052
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_17_1.json",
+      "bytes": 9051
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_18_0.json",
+      "bytes": 9047
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_18_1.json",
+      "bytes": 9046
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_19_0.json",
+      "bytes": 9051
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_19_1.json",
+      "bytes": 9051
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_20_0.json",
+      "bytes": 9051
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_20_1.json",
+      "bytes": 9051
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_21_0.json",
+      "bytes": 9048
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_21_1.json",
+      "bytes": 9049
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_22_0.json",
+      "bytes": 9041
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_22_1.json",
+      "bytes": 9040
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_23_0.json",
+      "bytes": 9053
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_23_1.json",
+      "bytes": 9052
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_24_0.json",
+      "bytes": 9038
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_24_1.json",
+      "bytes": 9036
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_25_0.json",
+      "bytes": 9050
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_25_1.json",
+      "bytes": 9050
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_26_0.json",
+      "bytes": 9047
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_26_1.json",
+      "bytes": 9045
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_27_0.json",
+      "bytes": 9046
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/episode_27_1.json",
+      "bytes": 9045
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/protocol.json",
+      "bytes": 2961
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/summary.csv",
+      "bytes": 2080
+    },
+    {
+      "path": "artifacts/m1/contract_v2/evaluation/summary.json",
+      "bytes": 15756
+    },
+    {
+      "path": "artifacts/m1/contract_v2/selected_version.json",
+      "bytes": 317
+    },
+    {
+      "path": "artifacts/m1/contract_v2/validation_summary.json",
+      "bytes": 2390
+    },
+    {
+      "path": "artifacts/m1/deepseek/demo.mp4",
+      "bytes": 91893
+    },
+    {
+      "path": "artifacts/m1/deepseek/report.json",
+      "bytes": 12429
+    },
+    {
+      "path": "artifacts/m1/demo.mp4",
+      "bytes": 91286
+    },
+    {
+      "path": "artifacts/m1/drop_failure.json",
+      "bytes": 5422
+    },
+    {
+      "path": "artifacts/m1/drop_failure.mp4",
+      "bytes": 53656
+    },
+    {
+      "path": "artifacts/m1/drop_recovery.json",
+      "bytes": 12577
+    },
+    {
+      "path": "artifacts/m1/drop_recovery.mp4",
+      "bytes": 124483
+    },
+    {
+      "path": "artifacts/m1/evaluation/00_0.json",
+      "bytes": 8067
+    },
+    {
+      "path": "artifacts/m1/evaluation/00_1.json",
+      "bytes": 8066
+    },
+    {
+      "path": "artifacts/m1/evaluation/01_0.json",
+      "bytes": 2504
+    },
+    {
+      "path": "artifacts/m1/evaluation/01_1.json",
+      "bytes": 9656
+    },
+    {
+      "path": "artifacts/m1/evaluation/02_0.json",
+      "bytes": 5457
+    },
+    {
+      "path": "artifacts/m1/evaluation/02_1.json",
+      "bytes": 12611
+    },
+    {
+      "path": "artifacts/m1/evaluation/03_0.json",
+      "bytes": 8079
+    },
+    {
+      "path": "artifacts/m1/evaluation/03_1.json",
+      "bytes": 8078
+    },
+    {
+      "path": "artifacts/m1/evaluation/04_0.json",
+      "bytes": 2504
+    },
+    {
+      "path": "artifacts/m1/evaluation/04_1.json",
+      "bytes": 9658
+    },
+    {
+      "path": "artifacts/m1/evaluation/05_0.json",
+      "bytes": 5456
+    },
+    {
+      "path": "artifacts/m1/evaluation/05_1.json",
+      "bytes": 12619
+    },
+    {
+      "path": "artifacts/m1/evaluation/06_0.json",
+      "bytes": 8076
+    },
+    {
+      "path": "artifacts/m1/evaluation/06_1.json",
+      "bytes": 8075
+    },
+    {
+      "path": "artifacts/m1/evaluation/07_0.json",
+      "bytes": 2504
+    },
+    {
+      "path": "artifacts/m1/evaluation/07_1.json",
+      "bytes": 9658
+    },
+    {
+      "path": "artifacts/m1/evaluation/08_0.json",
+      "bytes": 5458
+    },
+    {
+      "path": "artifacts/m1/evaluation/08_1.json",
+      "bytes": 12623
+    },
+    {
+      "path": "artifacts/m1/evaluation/09_0.json",
+      "bytes": 8079
+    },
+    {
+      "path": "artifacts/m1/evaluation/09_1.json",
+      "bytes": 8078
+    },
+    {
+      "path": "artifacts/m1/evaluation/10_0.json",
+      "bytes": 2505
+    },
+    {
+      "path": "artifacts/m1/evaluation/10_1.json",
+      "bytes": 9660
+    },
+    {
+      "path": "artifacts/m1/evaluation/11_0.json",
+      "bytes": 5457
+    },
+    {
+      "path": "artifacts/m1/evaluation/11_1.json",
+      "bytes": 12616
+    },
+    {
+      "path": "artifacts/m1/evaluation/12_0.json",
+      "bytes": 8073
+    },
+    {
+      "path": "artifacts/m1/evaluation/12_1.json",
+      "bytes": 8072
+    },
+    {
+      "path": "artifacts/m1/evaluation/13_0.json",
+      "bytes": 2503
+    },
+    {
+      "path": "artifacts/m1/evaluation/13_1.json",
+      "bytes": 9661
+    },
+    {
+      "path": "artifacts/m1/evaluation/14_0.json",
+      "bytes": 5459
+    },
+    {
+      "path": "artifacts/m1/evaluation/14_1.json",
+      "bytes": 12621
+    },
+    {
+      "path": "artifacts/m1/evaluation/15_0.json",
+      "bytes": 8076
+    },
+    {
+      "path": "artifacts/m1/evaluation/15_1.json",
+      "bytes": 8075
+    },
+    {
+      "path": "artifacts/m1/evaluation/16_0.json",
+      "bytes": 2505
+    },
+    {
+      "path": "artifacts/m1/evaluation/16_1.json",
+      "bytes": 9656
+    },
+    {
+      "path": "artifacts/m1/evaluation/17_0.json",
+      "bytes": 5456
+    },
+    {
+      "path": "artifacts/m1/evaluation/17_1.json",
+      "bytes": 12617
+    },
+    {
+      "path": "artifacts/m1/evaluation/18_0.json",
+      "bytes": 8075
+    },
+    {
+      "path": "artifacts/m1/evaluation/18_1.json",
+      "bytes": 8074
+    },
+    {
+      "path": "artifacts/m1/evaluation/19_0.json",
+      "bytes": 2505
+    },
+    {
+      "path": "artifacts/m1/evaluation/19_1.json",
+      "bytes": 9664
+    },
+    {
+      "path": "artifacts/m1/evaluation/20_0.json",
+      "bytes": 5460
+    },
+    {
+      "path": "artifacts/m1/evaluation/20_1.json",
+      "bytes": 12627
+    },
+    {
+      "path": "artifacts/m1/evaluation/21_0.json",
+      "bytes": 8077
+    },
+    {
+      "path": "artifacts/m1/evaluation/21_1.json",
+      "bytes": 8076
+    },
+    {
+      "path": "artifacts/m1/evaluation/22_0.json",
+      "bytes": 2499
+    },
+    {
+      "path": "artifacts/m1/evaluation/22_1.json",
+      "bytes": 9649
+    },
+    {
+      "path": "artifacts/m1/evaluation/23_0.json",
+      "bytes": 5456
+    },
+    {
+      "path": "artifacts/m1/evaluation/23_1.json",
+      "bytes": 12619
+    },
+    {
+      "path": "artifacts/m1/evaluation/summary.json",
+      "bytes": 7349
+    },
+    {
+      "path": "artifacts/m1/final_frame.png",
+      "bytes": 69864
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_00_0.json",
+      "bytes": 3673
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_00_1.json",
+      "bytes": 9468
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_01_0.json",
+      "bytes": 3675
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_01_1.json",
+      "bytes": 9468
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_02_0.json",
+      "bytes": 3672
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_02_1.json",
+      "bytes": 14496
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_03_0.json",
+      "bytes": 3674
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_03_1.json",
+      "bytes": 11605
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_04_0.json",
+      "bytes": 3676
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_04_1.json",
+      "bytes": 9472
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_05_0.json",
+      "bytes": 3672
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_05_1.json",
+      "bytes": 9464
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_06_0.json",
+      "bytes": 3681
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_06_1.json",
+      "bytes": 11925
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_07_0.json",
+      "bytes": 3681
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_07_1.json",
+      "bytes": 11917
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_08_0.json",
+      "bytes": 3684
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_08_1.json",
+      "bytes": 9479
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_09_0.json",
+      "bytes": 3687
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_09_1.json",
+      "bytes": 10600
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_10_0.json",
+      "bytes": 3688
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_10_1.json",
+      "bytes": 9487
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_11_0.json",
+      "bytes": 3685
+    },
+    {
+      "path": "artifacts/m1/online_paired/checkpoint_11_1.json",
+      "bytes": 16961
+    },
+    {
+      "path": "artifacts/m1/online_paired/diagnostics_summary.json",
+      "bytes": 1861
+    },
+    {
+      "path": "artifacts/m1/online_paired/discovery.jsonl",
+      "bytes": 85
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_00_0.json",
+      "bytes": 3962
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_00_1.json",
+      "bytes": 9757
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_01_0.json",
+      "bytes": 3964
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_01_1.json",
+      "bytes": 9757
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_02_0.json",
+      "bytes": 3961
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_02_1.json",
+      "bytes": 14783
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_03_0.json",
+      "bytes": 3963
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_03_1.json",
+      "bytes": 11892
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_04_0.json",
+      "bytes": 3965
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_04_1.json",
+      "bytes": 9761
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_05_0.json",
+      "bytes": 3961
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_05_1.json",
+      "bytes": 9753
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_06_0.json",
+      "bytes": 3983
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_06_1.json",
+      "bytes": 12226
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_07_0.json",
+      "bytes": 3983
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_07_1.json",
+      "bytes": 12218
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_08_0.json",
+      "bytes": 3986
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_08_1.json",
+      "bytes": 9781
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_09_0.json",
+      "bytes": 3989
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_09_1.json",
+      "bytes": 10901
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_10_0.json",
+      "bytes": 3990
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_10_1.json",
+      "bytes": 9789
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_11_0.json",
+      "bytes": 3987
+    },
+    {
+      "path": "artifacts/m1/online_paired/episode_11_1.json",
+      "bytes": 17261
+    },
+    {
+      "path": "artifacts/m1/online_paired/protocol.json",
+      "bytes": 828
+    },
+    {
+      "path": "artifacts/m1/online_paired/summary.csv",
+      "bytes": 3393
+    },
+    {
+      "path": "artifacts/m1/online_paired/summary.json",
+      "bytes": 15521
+    },
+    {
+      "path": "artifacts/m1/online_paired/video_00_0.mp4",
+      "bytes": 21871
+    },
+    {
+      "path": "artifacts/m1/online_paired/video_00_1.mp4",
+      "bytes": 22936
+    },
+    {
+      "path": "artifacts/m1/online_paired/video_06_0.mp4",
+      "bytes": 21219
+    },
+    {
+      "path": "artifacts/m1/online_paired/video_06_1.mp4",
+      "bytes": 55281
+    },
+    {
+      "path": "artifacts/m1/online_paired/video_06_1_final.png",
+      "bytes": 71734
+    },
+    {
+      "path": "artifacts/m1/report.json",
+      "bytes": 8029
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/alignment.json",
+      "bytes": 6393
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_100.npz",
+      "bytes": 25880
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_101.npz",
+      "bytes": 25022
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_102.npz",
+      "bytes": 25875
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_103.npz",
+      "bytes": 26155
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_104.npz",
+      "bytes": 25837
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_105.npz",
+      "bytes": 26016
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_106.npz",
+      "bytes": 26755
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_107.npz",
+      "bytes": 27099
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_108.npz",
+      "bytes": 25973
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_109.npz",
+      "bytes": 25287
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_110.npz",
+      "bytes": 24139
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_111.npz",
+      "bytes": 25510
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_112.npz",
+      "bytes": 26585
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_113.npz",
+      "bytes": 25993
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_114.npz",
+      "bytes": 25728
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_115.npz",
+      "bytes": 25754
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_116.npz",
+      "bytes": 27781
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_117.npz",
+      "bytes": 24564
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_118.npz",
+      "bytes": 25943
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/forward_119.npz",
+      "bytes": 25621
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/invariants.json",
+      "bytes": 118
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/physical_summary.json",
+      "bytes": 14592
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_100_lift_fixed.json",
+      "bytes": 50557
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_100_lift_old.json",
+      "bytes": 50557
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_100_pick_fixed.json",
+      "bytes": 50853
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_100_pick_old.json",
+      "bytes": 50860
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_100_release_fixed.json",
+      "bytes": 50822
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_100_release_old.json",
+      "bytes": 50799
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_101_lift_fixed.json",
+      "bytes": 50660
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_101_lift_old.json",
+      "bytes": 50710
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_101_pick_fixed.json",
+      "bytes": 50824
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_101_pick_old.json",
+      "bytes": 50829
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_101_release_fixed.json",
+      "bytes": 50821
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_101_release_old.json",
+      "bytes": 50815
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_102_lift_fixed.json",
+      "bytes": 50654
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_102_lift_old.json",
+      "bytes": 50647
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_102_pick_fixed.json",
+      "bytes": 50839
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_102_pick_old.json",
+      "bytes": 50857
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_102_release_fixed.json",
+      "bytes": 50776
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_102_release_old.json",
+      "bytes": 50771
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_103_lift_fixed.json",
+      "bytes": 50451
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_103_lift_old.json",
+      "bytes": 50441
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_103_pick_fixed.json",
+      "bytes": 50597
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_103_pick_old.json",
+      "bytes": 50611
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_103_release_fixed.json",
+      "bytes": 50726
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/probe_103_release_old.json",
+      "bytes": 50689
+    },
+    {
+      "path": "artifacts/m2/adapter_fix_v1/protocol.json",
+      "bytes": 1606
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/adapter_comparison.json",
+      "bytes": 831
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/aggregate.json",
+      "bytes": 14139
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/expert_actions_100.npz",
+      "bytes": 13712
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/expert_actions_101.npz",
+      "bytes": 13209
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/expert_actions_102.npz",
+      "bytes": 13653
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/expert_actions_103.npz",
+      "bytes": 13797
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/gripper_switches.json",
+      "bytes": 4414
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/phase_errors.json",
+      "bytes": 44554
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_100_lift.json",
+      "bytes": 52978
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_100_pick.json",
+      "bytes": 53297
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_100_release.json",
+      "bytes": 53389
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_101_lift.json",
+      "bytes": 53159
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_101_pick.json",
+      "bytes": 53351
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_101_release.json",
+      "bytes": 53424
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_102_lift.json",
+      "bytes": 53103
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_102_pick.json",
+      "bytes": 53358
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_102_release.json",
+      "bytes": 53346
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_103_lift.json",
+      "bytes": 52869
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_103_pick.json",
+      "bytes": 53186
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_103_release.json",
+      "bytes": 53244
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/probe_summary.json",
+      "bytes": 2176
+    },
+    {
+      "path": "artifacts/m2/diagnosis_v1/protocol.json",
+      "bytes": 1804
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/checkpoint.pt",
+      "bytes": 1095285
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/config.json",
+      "bytes": 372
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/gpu_samples.jsonl",
+      "bytes": 2875
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/loss.jsonl",
+      "bytes": 368519
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/statistics.json",
+      "bytes": 1806
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/telemetry.json",
+      "bytes": 441
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_100_final.png",
+      "bytes": 61186
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_100_H1.json",
+      "bytes": 17055
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_100_H1.mp4",
+      "bytes": 187611
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_101_H1.json",
+      "bytes": 17050
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_102_H1.json",
+      "bytes": 17049
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_103_H1.json",
+      "bytes": 17064
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_104_H1.json",
+      "bytes": 17054
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_105_H1.json",
+      "bytes": 17068
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_106_H1.json",
+      "bytes": 17035
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_107_H1.json",
+      "bytes": 17059
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_108_H1.json",
+      "bytes": 17075
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_109_H1.json",
+      "bytes": 17060
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_110_H1.json",
+      "bytes": 17049
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_111_H1.json",
+      "bytes": 17061
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_112_H1.json",
+      "bytes": 17074
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_113_H1.json",
+      "bytes": 17042
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_114_H1.json",
+      "bytes": 17042
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_115_H1.json",
+      "bytes": 17037
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_H1.csv",
+      "bytes": 1720
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_H1.json",
+      "bytes": 292605
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_metrics.json",
+      "bytes": 3230
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/training_curve.png",
+      "bytes": 68377
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/validation_116_H1.json",
+      "bytes": 17061
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/validation_116_H1.mp4",
+      "bytes": 140627
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/validation_117_H1.json",
+      "bytes": 17058
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/validation_118_H1.json",
+      "bytes": 17041
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/validation_119_H1.json",
+      "bytes": 17061
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/validation_H1.csv",
+      "bytes": 498
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/validation_H1.json",
+      "bytes": 73156
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/checkpoint.pt",
+      "bytes": 363253
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/config.json",
+      "bytes": 378
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/gpu_samples.jsonl",
+      "bytes": 1112
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/loss.jsonl",
+      "bytes": 368820
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/statistics.json",
+      "bytes": 1806
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/telemetry.json",
+      "bytes": 444
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_100_H1.json",
+      "bytes": 17386
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_100_H1.mp4",
+      "bytes": 165572
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_101_H1.json",
+      "bytes": 17458
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_102_H1.json",
+      "bytes": 17461
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_103_H1.json",
+      "bytes": 17439
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_104_H1.json",
+      "bytes": 17471
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_105_H1.json",
+      "bytes": 17485
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_106_H1.json",
+      "bytes": 17466
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_107_H1.json",
+      "bytes": 17468
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_108_H1.json",
+      "bytes": 17477
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_109_H1.json",
+      "bytes": 17500
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_110_H1.json",
+      "bytes": 17432
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_111_H1.json",
+      "bytes": 17493
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_112_H1.json",
+      "bytes": 17483
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_113_H1.json",
+      "bytes": 17449
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_114_H1.json",
+      "bytes": 17501
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_115_H1.json",
+      "bytes": 17451
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_H1.csv",
+      "bytes": 1760
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_H1.json",
+      "bytes": 299151
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/train_metrics.json",
+      "bytes": 3237
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/training_curve.png",
+      "bytes": 67675
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/validation_116_H1.json",
+      "bytes": 17395
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/validation_116_H1.mp4",
+      "bytes": 155769
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/validation_117_H1.json",
+      "bytes": 17472
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/validation_118_H1.json",
+      "bytes": 17461
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/validation_119_H1.json",
+      "bytes": 17487
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/validation_H1.csv",
+      "bytes": 514
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/B_history/validation_H1.json",
+      "bytes": 74750
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/budget.json",
+      "bytes": 155
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/budget_start.json",
+      "bytes": 59
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/conclusion.json",
+      "bytes": 90
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/run.json",
+      "bytes": 445
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/selection.json",
+      "bytes": 204
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/summary.json",
+      "bytes": 5640
+    },
+    {
+      "path": "artifacts/m2/pilot/attempts.json",
+      "bytes": 3692
+    },
+    {
+      "path": "artifacts/m2/pilot/diagnostics.json",
+      "bytes": 820
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_100/metadata.json",
+      "bytes": 421
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_100/rgb.npz",
+      "bytes": 916896
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_100/transitions.npz",
+      "bytes": 55025
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_101/metadata.json",
+      "bytes": 422
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_101/rgb.npz",
+      "bytes": 888570
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_101/transitions.npz",
+      "bytes": 52561
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_102/metadata.json",
+      "bytes": 422
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_102/rgb.npz",
+      "bytes": 909144
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_102/transitions.npz",
+      "bytes": 54604
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_103/metadata.json",
+      "bytes": 421
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_103/rgb.npz",
+      "bytes": 932260
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_103/transitions.npz",
+      "bytes": 55739
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_104/metadata.json",
+      "bytes": 421
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_104/rgb.npz",
+      "bytes": 917289
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_104/transitions.npz",
+      "bytes": 54944
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_105/metadata.json",
+      "bytes": 421
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_105/rgb.npz",
+      "bytes": 911114
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_105/transitions.npz",
+      "bytes": 54945
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_106/metadata.json",
+      "bytes": 421
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_106/rgb.npz",
+      "bytes": 929885
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_106/transitions.npz",
+      "bytes": 56141
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_107/metadata.json",
+      "bytes": 422
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_107/rgb.npz",
+      "bytes": 931232
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_107/transitions.npz",
+      "bytes": 55881
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_108/metadata.json",
+      "bytes": 418
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_108/rgb.npz",
+      "bytes": 906216
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_108/transitions.npz",
+      "bytes": 54553
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_109/metadata.json",
+      "bytes": 422
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_109/rgb.npz",
+      "bytes": 898025
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_109/transitions.npz",
+      "bytes": 53521
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_110/metadata.json",
+      "bytes": 421
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_110/rgb.npz",
+      "bytes": 868303
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_110/transitions.npz",
+      "bytes": 51171
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_111/metadata.json",
+      "bytes": 421
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_111/rgb.npz",
+      "bytes": 870840
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_111/transitions.npz",
+      "bytes": 52928
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_112/metadata.json",
+      "bytes": 423
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_112/rgb.npz",
+      "bytes": 941466
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_112/transitions.npz",
+      "bytes": 56496
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_113/metadata.json",
+      "bytes": 422
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_113/rgb.npz",
+      "bytes": 876095
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_113/transitions.npz",
+      "bytes": 53886
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_114/metadata.json",
+      "bytes": 422
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_114/rgb.npz",
+      "bytes": 892723
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_114/transitions.npz",
+      "bytes": 53477
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_115/metadata.json",
+      "bytes": 421
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_115/rgb.npz",
+      "bytes": 883332
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_115/transitions.npz",
+      "bytes": 53942
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_116/metadata.json",
+      "bytes": 422
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_116/rgb.npz",
+      "bytes": 948078
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_116/transitions.npz",
+      "bytes": 56498
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_117/metadata.json",
+      "bytes": 422
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_117/rgb.npz",
+      "bytes": 867398
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_117/transitions.npz",
+      "bytes": 51949
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_118/metadata.json",
+      "bytes": 422
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_118/rgb.npz",
+      "bytes": 926122
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_118/transitions.npz",
+      "bytes": 55562
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_119/metadata.json",
+      "bytes": 422
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_119/rgb.npz",
+      "bytes": 923216
+    },
+    {
+      "path": "artifacts/m2/pilot/episode_119/transitions.npz",
+      "bytes": 54498
+    },
+    {
+      "path": "artifacts/m2/pilot/evaluation/gpu.json",
+      "bytes": 268
+    },
+    {
+      "path": "artifacts/m2/pilot/evaluation/report.json",
+      "bytes": 433908
+    },
+    {
+      "path": "artifacts/m2/pilot/evaluation/summary.csv",
+      "bytes": 1154
+    },
+    {
+      "path": "artifacts/m2/pilot/evaluation/summary.json",
+      "bytes": 1330
+    },
+    {
+      "path": "artifacts/m2/pilot/evaluation/train_100.mp4",
+      "bytes": 184609
+    },
+    {
+      "path": "artifacts/m2/pilot/evaluation/validation_116.mp4",
+      "bytes": 410700
+    },
+    {
+      "path": "artifacts/m2/pilot/evaluation/validation_116_final.png",
+      "bytes": 61344
+    },
+    {
+      "path": "artifacts/m2/pilot/replay.json",
+      "bytes": 4025
+    },
+    {
+      "path": "artifacts/m2/pilot/replay_without_render.json",
+      "bytes": 4713
+    },
+    {
+      "path": "artifacts/m2/pilot/split.json",
+      "bytes": 246
+    },
+    {
+      "path": "artifacts/m2/pilot/training/checkpoint.pt",
+      "bytes": 1095285
+    },
+    {
+      "path": "artifacts/m2/pilot/training/checkpoint_legacy.pt",
+      "bytes": 1095349
+    },
+    {
+      "path": "artifacts/m2/pilot/training/config.json",
+      "bytes": 557
+    },
+    {
+      "path": "artifacts/m2/pilot/training/loss.csv",
+      "bytes": 517
+    },
+    {
+      "path": "artifacts/m2/pilot/training/loss.json",
+      "bytes": 1235
+    },
+    {
+      "path": "artifacts/m2/pilot/training/loss.png",
+      "bytes": 58974
+    },
+    {
+      "path": "artifacts/m2/pilot/training/metrics.json",
+      "bytes": 404
+    },
+    {
+      "path": "artifacts/m2/pilot/training/overfit.json",
+      "bytes": 6212
+    },
+    {
+      "path": "artifacts/m2/pilot/training/statistics.json",
+      "bytes": 1806
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/budget.json",
+      "bytes": 298
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/checkpoint.pt",
+      "bytes": 1098997
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/conclusion.json",
+      "bytes": 117
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/config.json",
+      "bytes": 1160
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/gpu_samples.jsonl",
+      "bytes": 473
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/loss.jsonl",
+      "bytes": 36085
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/run_started.json",
+      "bytes": 97
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/selection.json",
+      "bytes": 131
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/statistics.json",
+      "bytes": 1806
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/summary.json",
+      "bytes": 1606
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/task_start.json",
+      "bytes": 106
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/telemetry.json",
+      "bytes": 327
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_100_final.png",
+      "bytes": 66123
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_100_H1.json",
+      "bytes": 112781
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_100_H1.mp4",
+      "bytes": 53956
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_101_H1.json",
+      "bytes": 103433
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_102_H1.json",
+      "bytes": 130054
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_103_H1.json",
+      "bytes": 157727
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_104_H1.json",
+      "bytes": 114818
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_105_H1.json",
+      "bytes": 122026
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_106_H1.json",
+      "bytes": 103229
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_107_H1.json",
+      "bytes": 111650
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_108_H1.json",
+      "bytes": 112647
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_109_H1.json",
+      "bytes": 112738
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_110_H1.json",
+      "bytes": 103526
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_111_H1.json",
+      "bytes": 112696
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_112_H1.json",
+      "bytes": 183833
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_113_H1.json",
+      "bytes": 115732
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_114_H1.json",
+      "bytes": 113750
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_115_H1.json",
+      "bytes": 121951
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_H1.csv",
+      "bytes": 1725
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_H1.json",
+      "bytes": 2105838
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_labels.npz",
+      "bytes": 742
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_metrics.json",
+      "bytes": 325
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/training_curve.png",
+      "bytes": 85012
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/training_started.json",
+      "bytes": 43
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/validation_116_H1.json",
+      "bytes": 139307
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/validation_116_H1.mp4",
+      "bytes": 58584
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/validation_117_H1.json",
+      "bytes": 103601
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/validation_118_H1.json",
+      "bytes": 103412
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/validation_119_H1.json",
+      "bytes": 103345
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/validation_H1.csv",
+      "bytes": 517
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/validation_H1.json",
+      "bytes": 489944
+    },
+    {
+      "path": "artifacts/smoke/frame.png",
+      "bytes": 29987
+    },
+    {
+      "path": "artifacts/smoke/report.json",
+      "bytes": 532
+    },
+    {
+      "path": "artifacts/smoke/smoke.mp4",
+      "bytes": 22590
+    },
+    {
+      "path": "artifacts/stage_showcase/api_preview.png",
+      "bytes": 158530
+    },
+    {
+      "path": "artifacts/stage_showcase/embodied_stage_30s.mp4",
+      "bytes": 1165994
+    },
+    {
+      "path": "artifacts/stage_showcase/final_contact_sheet.jpg",
+      "bytes": 124053
+    },
+    {
+      "path": "artifacts/stage_showcase/m2_failure_preview.png",
+      "bytes": 146908
+    },
+    {
+      "path": "artifacts/stage_showcase/manifest.json",
+      "bytes": 58010
+    },
+    {
+      "path": "artifacts/stage_showcase/rule_failure_preview.png",
+      "bytes": 157903
+    },
+    {
+      "path": "artifacts/stage_showcase/sealed_preview.png",
+      "bytes": 115050
+    },
+    {
+      "path": "artifacts/stage_showcase/source_contact_sheet.jpg",
+      "bytes": 54714
+    },
+    {
+      "path": "artifacts/stage_showcase/v2_data_preview.png",
+      "bytes": 94552
+    },
+    {
+      "path": "docs/AGY_M2_BRIEF_2026-12-06.md",
+      "bytes": 2803
+    },
+    {
+      "path": "docs/AGY_STAGE_ASSESSMENT_2026-12-06.md",
+      "bytes": 7969
+    },
+    {
+      "path": "docs/AGY_VIDEO_BRIEF_2026-12-07.txt",
+      "bytes": 22950
+    },
+    {
+      "path": "docs/EMBODIED_AI_HANDOFF_2026-12-06.md",
+      "bytes": 6369
+    },
+    {
+      "path": "docs/M1_CONTRACT_VALIDATION_2026-12-06.md",
+      "bytes": 6463
+    },
+    {
+      "path": "docs/M1_EXECUTION_2026-12-06.md",
+      "bytes": 8551
+    },
+    {
+      "path": "docs/M2_ADAPTER_FIX_2026-12-06.md",
+      "bytes": 7842
+    },
+    {
+      "path": "docs/M2_DIAGNOSIS_2026-12-06.md",
+      "bytes": 9540
+    },
+    {
+      "path": "docs/M2_INTEGRATED_NEXT_RUN.md",
+      "bytes": 8008
+    },
+    {
+      "path": "docs/M2_INTEGRATED_TRAINING_REPORT.md",
+      "bytes": 7952
+    },
+    {
+      "path": "docs/M2_PILOT_2026-12-06.md",
+      "bytes": 8727
+    },
+    {
+      "path": "docs/M2_SKILL_CONDITIONED_DECISION.md",
+      "bytes": 5401
+    },
+    {
+      "path": "docs/M2_SKILL_CONDITIONED_REPORT.md",
+      "bytes": 10212
+    },
+    {
+      "path": "docs/M2_STAGE_INSTRUCTIONS_2026-12-06.md",
+      "bytes": 7908
+    },
+    {
+      "path": "docs/PROJECT_PLAN_2026-12-06.md",
+      "bytes": 10509
+    },
+    {
+      "path": "docs/README_PACKAGE_2026-12-07.md",
+      "bytes": 4980
+    },
+    {
+      "path": "docs/STAGE_DELIVERY_2026-12-06.md",
+      "bytes": 6442
+    },
+    {
+      "path": "docs/STAGE_VIDEO_SOURCES_2026-12-07.md",
+      "bytes": 5451
+    },
+    {
+      "path": "embodied/__init__.py",
+      "bytes": 2
+    },
+    {
+      "path": "embodied/credentials.py",
+      "bytes": 2404
+    },
+    {
+      "path": "embodied/m1.py",
+      "bytes": 18335
+    },
+    {
+      "path": "embodied/m2.py",
+      "bytes": 2551
+    },
+    {
+      "path": "embodied/m2_diagnosis.py",
+      "bytes": 2228
+    },
+    {
+      "path": "embodied/m2_integrated.py",
+      "bytes": 1497
+    },
+    {
+      "path": "embodied/m2_skill.py",
+      "bytes": 2112
+    },
+    {
+      "path": "embodied/planning_contract.py",
+      "bytes": 2167
+    },
+    {
+      "path": "GITHUB_PACKAGE.md",
+      "bytes": 1221
+    },
+    {
+      "path": "README.md",
+      "bytes": 3509
+    },
+    {
+      "path": "README.zh-CN.md",
+      "bytes": 5219
+    },
+    {
+      "path": "README_HISTORY_2026-12-06.md",
+      "bytes": 6850
+    },
+    {
+      "path": "requirements-m2-lock.txt",
+      "bytes": 606
+    },
+    {
+      "path": "requirements-sim-lock.txt",
+      "bytes": 371
+    },
+    {
+      "path": "requirements-sim.txt",
+      "bytes": 160
+    },
+    {
+      "path": "scripts/build_stage_showcase.py",
+      "bytes": 9940
+    },
+    {
+      "path": "scripts/collect_m2_pilot.py",
+      "bytes": 4812
+    },
+    {
+      "path": "scripts/compare_m2_adapters.py",
+      "bytes": 7295
+    },
+    {
+      "path": "scripts/diagnose_m2.py",
+      "bytes": 7317
+    },
+    {
+      "path": "scripts/evaluate_m1.py",
+      "bytes": 1484
+    },
+    {
+      "path": "scripts/evaluate_m2_pilot.py",
+      "bytes": 4187
+    },
+    {
+      "path": "scripts/evaluate_online.py",
+      "bytes": 8480
+    },
+    {
+      "path": "scripts/package_github.py",
+      "bytes": 9910
+    },
+    {
+      "path": "scripts/run_m1.py",
+      "bytes": 910
+    },
+    {
+      "path": "scripts/run_m2_integrated.py",
+      "bytes": 14672
+    },
+    {
+      "path": "scripts/run_m2_skill.py",
+      "bytes": 10991
+    },
+    {
+      "path": "scripts/secure_deepseek.py",
+      "bytes": 3352
+    },
+    {
+      "path": "scripts/smoke_sim.py",
+      "bytes": 2374
+    },
+    {
+      "path": "scripts/train_m2_pilot.py",
+      "bytes": 5638
+    },
+    {
+      "path": "scripts/validate_contract.py",
+      "bytes": 10294
+    },
+    {
+      "path": "tests/test_api.py",
+      "bytes": 3637
+    },
+    {
+      "path": "tests/test_contract.py",
+      "bytes": 4038
+    },
+    {
+      "path": "tests/test_contract_study.py",
+      "bytes": 2727
+    },
+    {
+      "path": "tests/test_m1.py",
+      "bytes": 2385
+    },
+    {
+      "path": "tests/test_m2.py",
+      "bytes": 2718
+    },
+    {
+      "path": "tests/test_m2_adapter_fix.py",
+      "bytes": 1877
+    },
+    {
+      "path": "tests/test_m2_diagnosis.py",
+      "bytes": 1963
+    },
+    {
+      "path": "tests/test_m2_integrated.py",
+      "bytes": 3240
+    },
+    {
+      "path": "tests/test_m2_skill.py",
+      "bytes": 5798
+    },
+    {
+      "path": "tests/test_online.py",
+      "bytes": 2742
+    }
+  ],
+  "presentation_note": "2026-12-07: named Embodied Agent Lab; bilingual README added; original README retained in docs/README_PACKAGE_2026-12-07.md. Experiment assets unchanged."
+}

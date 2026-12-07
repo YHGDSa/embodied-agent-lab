@@ -1,0 +1,202 @@
+[
+  {
+    "seed": 100,
+    "frames": 133,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.001798182725906372
+  },
+  {
+    "seed": 101,
+    "frames": 127,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.002394348382949829
+  },
+  {
+    "seed": 102,
+    "frames": 132,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.0025154948234558105
+  },
+  {
+    "seed": 103,
+    "frames": 135,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.003026902675628662
+  },
+  {
+    "seed": 104,
+    "frames": 133,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.001809239387512207
+  },
+  {
+    "seed": 105,
+    "frames": 133,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.008143842220306396
+  },
+  {
+    "seed": 106,
+    "frames": 136,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.0018773674964904785
+  },
+  {
+    "seed": 107,
+    "frames": 135,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.002856045961380005
+  },
+  {
+    "seed": 108,
+    "frames": 132,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.0015714764595031738
+  },
+  {
+    "seed": 109,
+    "frames": 129,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.0038965046405792236
+  },
+  {
+    "seed": 110,
+    "frames": 124,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.0022965818643569946
+  },
+  {
+    "seed": 111,
+    "frames": 127,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.002702474594116211
+  },
+  {
+    "seed": 112,
+    "frames": 137,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.0039945244789123535
+  },
+  {
+    "seed": 113,
+    "frames": 130,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.0018235445022583008
+  },
+  {
+    "seed": 114,
+    "frames": 129,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.0019134581089019775
+  },
+  {
+    "seed": 115,
+    "frames": 130,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.002190709114074707
+  },
+  {
+    "seed": 116,
+    "frames": 137,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.0021250545978546143
+  },
+  {
+    "seed": 117,
+    "frames": 125,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.002046823501586914
+  },
+  {
+    "seed": 118,
+    "frames": 134,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.0019857287406921387
+  },
+  {
+    "seed": 119,
+    "frames": 132,
+    "shared_vs_original_training_exact": true,
+    "max_fixed_input_error": 0.0,
+    "max_fixed_action_chunk_error": 0.0,
+    "max_fixed_raw_chunk_error": 0.0,
+    "max_old_input_error": 0.004492879379540682,
+    "max_old_action_chunk_error": 0.002026498317718506
+  }
+]

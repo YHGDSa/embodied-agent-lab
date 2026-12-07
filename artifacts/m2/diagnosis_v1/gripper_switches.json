@@ -1,0 +1,218 @@
+[
+  {
+    "seed": 100,
+    "expert_step": 24,
+    "expert_sim_seconds": 0.96,
+    "predicted_nearest_switch_within10": 23,
+    "lag_steps": -1,
+    "expert_gripper": -1.0,
+    "predicted_gripper": -0.37209174036979675,
+    "local_steps": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "local_predicted_gripper": [
+      0.46143361926078796,
+      0.10600259155035019,
+      -0.17385920882225037,
+      -0.37209174036979675,
+      -0.8013215661048889,
+      -0.9069580435752869,
+      -0.8720669746398926
+    ]
+  },
+  {
+    "seed": 100,
+    "expert_step": 83,
+    "expert_sim_seconds": 3.3200000000000003,
+    "predicted_nearest_switch_within10": 82,
+    "lag_steps": -1,
+    "expert_gripper": 1.0,
+    "predicted_gripper": 0.6659826636314392,
+    "local_steps": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86
+    ],
+    "local_predicted_gripper": [
+      -0.6900607347488403,
+      -0.4895360469818115,
+      0.2131643146276474,
+      0.6659826636314392,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 101,
+    "expert_step": 25,
+    "expert_sim_seconds": 1.0,
+    "predicted_nearest_switch_within10": 25,
+    "lag_steps": 0,
+    "expert_gripper": -1.0,
+    "predicted_gripper": -0.0846654623746872,
+    "local_steps": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "local_predicted_gripper": [
+      0.7889590263366699,
+      0.4479755759239197,
+      0.1576317399740219,
+      -0.0846654623746872,
+      -0.7152953147888184,
+      -0.8689464926719666,
+      -0.9705842137336731
+    ]
+  },
+  {
+    "seed": 101,
+    "expert_step": 79,
+    "expert_sim_seconds": 3.16,
+    "predicted_nearest_switch_within10": 80,
+    "lag_steps": 1,
+    "expert_gripper": 1.0,
+    "predicted_gripper": -0.12538090348243713,
+    "local_steps": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "local_predicted_gripper": [
+      -1.0,
+      -0.7741381525993347,
+      -0.4520832896232605,
+      -0.12538090348243713,
+      1.0,
+      0.8532846570014954,
+      0.9480870366096497
+    ]
+  },
+  {
+    "seed": 102,
+    "expert_step": 24,
+    "expert_sim_seconds": 0.96,
+    "predicted_nearest_switch_within10": 24,
+    "lag_steps": 0,
+    "expert_gripper": -1.0,
+    "predicted_gripper": -0.13413676619529724,
+    "local_steps": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "local_predicted_gripper": [
+      0.6307822465896606,
+      0.32151973247528076,
+      0.06471443176269531,
+      -0.13413676619529724,
+      -0.7604778409004211,
+      -0.8650736212730408,
+      -0.9416137337684631
+    ]
+  },
+  {
+    "seed": 102,
+    "expert_step": 83,
+    "expert_sim_seconds": 3.3200000000000003,
+    "predicted_nearest_switch_within10": 83,
+    "lag_steps": 0,
+    "expert_gripper": 1.0,
+    "predicted_gripper": 0.4267682731151581,
+    "local_steps": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86
+    ],
+    "local_predicted_gripper": [
+      -0.8311857581138611,
+      -0.6268890500068665,
+      -0.3196956515312195,
+      0.4267682731151581,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 103,
+    "expert_step": 25,
+    "expert_sim_seconds": 1.0,
+    "predicted_nearest_switch_within10": 25,
+    "lag_steps": 0,
+    "expert_gripper": -1.0,
+    "predicted_gripper": -0.06882195174694061,
+    "local_steps": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "local_predicted_gripper": [
+      0.6224117875099182,
+      0.34888720512390137,
+      0.11049944162368774,
+      -0.06882195174694061,
+      -0.7191795110702515,
+      -0.8930703997612,
+      -0.9702429175376892
+    ]
+  },
+  {
+    "seed": 103,
+    "expert_step": 85,
+    "expert_sim_seconds": 3.4,
+    "predicted_nearest_switch_within10": 85,
+    "lag_steps": 0,
+    "expert_gripper": 1.0,
+    "predicted_gripper": 0.22583895921707153,
+    "local_steps": [
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88
+    ],
+    "local_predicted_gripper": [
+      -0.8203632235527039,
+      -0.5465218424797058,
+      -0.12410224974155426,
+      0.22583895921707153,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+]

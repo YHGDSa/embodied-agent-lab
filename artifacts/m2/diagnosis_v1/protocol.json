@@ -1,0 +1,89 @@
+{
+  "checkpoint": "artifacts\\m2\\pilot\\training\\checkpoint.pt",
+  "seeds": [
+    100,
+    101,
+    102,
+    103
+  ],
+  "windows": [
+    {
+      "seed": 100,
+      "phase": "pick",
+      "start": 22,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 100,
+      "phase": "lift",
+      "start": 42,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 100,
+      "phase": "release",
+      "start": 83,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 101,
+      "phase": "pick",
+      "start": 23,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 101,
+      "phase": "lift",
+      "start": 43,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 101,
+      "phase": "release",
+      "start": 79,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 102,
+      "phase": "pick",
+      "start": 22,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 102,
+      "phase": "lift",
+      "start": 42,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 102,
+      "phase": "release",
+      "start": 83,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 103,
+      "phase": "pick",
+      "start": 23,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 103,
+      "phase": "lift",
+      "start": 43,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 103,
+      "phase": "release",
+      "start": 85,
+      "max_learned_steps": 20
+    }
+  ],
+  "learned_steps_limit": 240,
+  "K": 8,
+  "H": 1,
+  "tolerance": 1e-09,
+  "phase_method": "offline deterministic reconstruction, validates every expert action to 1e-12; no expert re-execution for labels",
+  "window_selection": "first closing command minus2; first lift step; first release step, fixed before probes"
+}

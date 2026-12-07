@@ -1,0 +1,58 @@
+[
+  {
+    "group": "train",
+    "successes": 0,
+    "episodes": 4,
+    "steps": 2400,
+    "wall_seconds": 8.29404539999814,
+    "failure_reasons": {
+      "object_off_goal": 3,
+      "never_lifted": 1
+    },
+    "K": 8,
+    "H": 1,
+    "forward_seconds_ms": {
+      "p50": 0.7060999996610917,
+      "p95": 1.254814997810172,
+      "mean": 0.7996792083834711
+    },
+    "policy_seconds_ms": {
+      "p50": 0.976200000877725,
+      "p95": 1.6823400004795983,
+      "mean": 1.0891976666774401
+    },
+    "env_step_seconds_ms": {
+      "p50": 0.7535999993706355,
+      "p95": 0.9399450009368591,
+      "mean": 0.7713128749477013
+    }
+  },
+  {
+    "group": "validation",
+    "successes": 0,
+    "episodes": 4,
+    "steps": 2400,
+    "wall_seconds": 9.154158199999074,
+    "failure_reasons": {
+      "object_off_goal": 3,
+      "never_lifted": 1
+    },
+    "K": 8,
+    "H": 1,
+    "forward_seconds_ms": {
+      "p50": 0.8565500011172844,
+      "p95": 1.763085000129649,
+      "mean": 1.013209708329062
+    },
+    "policy_seconds_ms": {
+      "p50": 1.2440499995136634,
+      "p95": 2.209709997987373,
+      "mean": 1.392906124980679
+    },
+    "env_step_seconds_ms": {
+      "p50": 0.8358000013686251,
+      "p95": 1.2160400005086556,
+      "mean": 0.882900708370471
+    }
+  }
+]

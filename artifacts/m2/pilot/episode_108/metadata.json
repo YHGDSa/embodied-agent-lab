@@ -1,0 +1,12 @@
+{
+  "seed": 108,
+  "status": "completed",
+  "success": true,
+  "home_distance_m": 0.0069962234868354,
+  "steps": 132,
+  "wall_seconds": 0.435992200000328,
+  "action_dtype": "float64 (actual expert env.step input)",
+  "coordinates": "Fetch world xyz; action xyz normalized displacement, fourth gripper command",
+  "rgb": "default Fetch camera, 640x480 resized bilinear to128x128; no overlays",
+  "dt": 0.04
+}

@@ -1,0 +1,41 @@
+{
+  "model": "State-Chunk Transformer",
+  "input": 28,
+  "action": 4,
+  "K": 8,
+  "H": 1,
+  "layers": 2,
+  "width": 128,
+  "heads": 4,
+  "batch_size": 128,
+  "steps": 500,
+  "learning_rate": 0.001,
+  "seed": 0,
+  "overfit_max_steps": 200,
+  "device": "cuda",
+  "torch": "2.11.0+cu128",
+  "train_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+  ],
+  "validation_seeds": [
+    116,
+    117,
+    118,
+    119
+  ]
+}

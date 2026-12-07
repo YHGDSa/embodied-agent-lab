@@ -1,0 +1,7 @@
+{
+  "checkpoint": "checkpoint.pt",
+  "train_successes": 0,
+  "validation_successes": 0,
+  "qualified": false,
+  "main_H": 1
+}

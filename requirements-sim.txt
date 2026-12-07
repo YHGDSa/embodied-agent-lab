@@ -1,0 +1,7 @@
+# Windows Python 3.11 smoke verified on 2026-12-06.
+gymnasium==1.4.0
+gymnasium-robotics==1.4.2
+mujoco==3.3.7
+numpy==2.4.6
+imageio==2.38.2
+imageio-ffmpeg==0.8.2

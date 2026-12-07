@@ -1,0 +1,11 @@
+{
+  "steps": 500,
+  "status": "train_only_early_stop",
+  "training_and_checks_seconds": 4.035357400003704,
+  "synchronized_optimizer_seconds": 3.3084673999765073,
+  "allocated_peak_mib": 42.5244140625,
+  "reserved_peak_mib": 58.0,
+  "nvidia_before_mib": 4928,
+  "nvidia_max_sampled_mib": 5012,
+  "reload_error": 0.0
+}

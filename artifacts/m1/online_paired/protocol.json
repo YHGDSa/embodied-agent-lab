@@ -1,0 +1,52 @@
+{
+  "model": "deepseek-flash",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "normal_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "drop_seeds": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "max_steps": 600,
+  "max_tokens": 2048,
+  "thinking": "disabled",
+  "timeout_seconds": 45,
+  "max_planning_requests": 48,
+  "arms": {
+    "no_recovery": 1,
+    "full_recovery": 3
+  },
+  "order": "seed ascending, no recovery then full recovery",
+  "video_episodes": [
+    "00_0",
+    "00_1",
+    "06_0",
+    "06_1"
+  ],
+  "prompt_version": "m1-original-v1",
+  "fault": "first lift then open gripper 20 steps",
+  "resume_policy": "skip completed; interrupted checkpoints become retained failures; never rerun"
+}

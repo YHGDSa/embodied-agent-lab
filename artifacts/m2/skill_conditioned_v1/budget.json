@@ -1,0 +1,9 @@
+{
+  "elapsed_task_seconds": 502.6524748802185,
+  "limit_seconds": 900,
+  "training_attempts": 1,
+  "setup_charge_seconds": 120,
+  "model_execution_completed_seconds": 255.63455605506897,
+  "includes_post_run_tests_and_artifact_preparation": true,
+  "includes_final_tests_and_report": true
+}

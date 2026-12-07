@@ -1,0 +1,18 @@
+{
+  "attempt": "A",
+  "history": false,
+  "input": 28,
+  "K": 8,
+  "H": 1,
+  "seed": 0,
+  "max_steps": 5000,
+  "batch": 128,
+  "loss": ".7 first masked L1 + .3 future masked L1, normalized action space",
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "schedule": "cosine",
+  "clip": 1,
+  "torch": "2.11.0+cu128",
+  "train_episodes": 16,
+  "parameters": 270468
+}

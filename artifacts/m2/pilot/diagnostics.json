@@ -1,0 +1,28 @@
+{
+  "train": {
+    "masked_normalized_mse": 0.112398162484169,
+    "first_action_mae_per_dim": [
+      0.022611015148848387,
+      0.0201953818797524,
+      0.04784349759498156,
+      0.11544846868644035
+    ],
+    "gripper_sign_agreement": 0.9938154138915318,
+    "max_abs_normalized_dataset_state": 20.921541213989258
+  },
+  "validation": {
+    "masked_normalized_mse": 0.16700512170791626,
+    "first_action_mae_per_dim": [
+      0.032801447604875335,
+      0.030954559855872976,
+      0.050711802817941895,
+      0.12803987585798357
+    ],
+    "gripper_sign_agreement": 0.9943181818181818,
+    "max_abs_normalized_dataset_state": 13.223518371582031
+  },
+  "near_constant_state_indices": [
+    27
+  ],
+  "scope": "offline teacher-forced diagnostics only; no new rollout or optimizer step"
+}

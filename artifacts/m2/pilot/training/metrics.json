@@ -1,0 +1,10 @@
+{
+  "parameters": 270468,
+  "checkpoint_max_output_error": 0.0,
+  "seconds_500_steps": null,
+  "allocated_peak_mib": null,
+  "reserved_peak_mib": null,
+  "loss_curve_points": 11,
+  "telemetry_limitation": "Original process exited at reload verification before telemetry save; 11 stdout points recovered; no 500-step retraining.",
+  "file_timestamp_elapsed_estimate_seconds": 2.6558139324188232
+}

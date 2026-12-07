@@ -1,0 +1,380 @@
+{
+  "protocol": "24 fixed seeds, 8 per predefined group; paired recovery off/on; guards and oracle in both arms",
+  "planner": "rule/fault; no DeepSeek API calls",
+  "summary": [
+    {
+      "group": "clean",
+      "recovery": false,
+      "successes": 8,
+      "episodes": 8
+    },
+    {
+      "group": "clean",
+      "recovery": true,
+      "successes": 8,
+      "episodes": 8
+    },
+    {
+      "group": "invalid_object",
+      "recovery": false,
+      "successes": 0,
+      "episodes": 8
+    },
+    {
+      "group": "invalid_object",
+      "recovery": true,
+      "successes": 8,
+      "episodes": 8
+    },
+    {
+      "group": "drop_after_lift",
+      "recovery": false,
+      "successes": 0,
+      "episodes": 8
+    },
+    {
+      "group": "drop_after_lift",
+      "recovery": true,
+      "successes": 8,
+      "episodes": 8
+    }
+  ],
+  "episodes": [
+    {
+      "seed": 0,
+      "group": "clean",
+      "recovery": false,
+      "success": true,
+      "steps": 139
+    },
+    {
+      "seed": 0,
+      "group": "clean",
+      "recovery": true,
+      "success": true,
+      "steps": 139
+    },
+    {
+      "seed": 1,
+      "group": "invalid_object",
+      "recovery": false,
+      "success": false,
+      "steps": 0
+    },
+    {
+      "seed": 1,
+      "group": "invalid_object",
+      "recovery": true,
+      "success": true,
+      "steps": 132
+    },
+    {
+      "seed": 2,
+      "group": "drop_after_lift",
+      "recovery": false,
+      "success": false,
+      "steps": 77
+    },
+    {
+      "seed": 2,
+      "group": "drop_after_lift",
+      "recovery": true,
+      "success": true,
+      "steps": 196
+    },
+    {
+      "seed": 3,
+      "group": "clean",
+      "recovery": false,
+      "success": true,
+      "steps": 134
+    },
+    {
+      "seed": 3,
+      "group": "clean",
+      "recovery": true,
+      "success": true,
+      "steps": 134
+    },
+    {
+      "seed": 4,
+      "group": "invalid_object",
+      "recovery": false,
+      "success": false,
+      "steps": 0
+    },
+    {
+      "seed": 4,
+      "group": "invalid_object",
+      "recovery": true,
+      "success": true,
+      "steps": 133
+    },
+    {
+      "seed": 5,
+      "group": "drop_after_lift",
+      "recovery": false,
+      "success": false,
+      "steps": 77
+    },
+    {
+      "seed": 5,
+      "group": "drop_after_lift",
+      "recovery": true,
+      "success": true,
+      "steps": 195
+    },
+    {
+      "seed": 6,
+      "group": "clean",
+      "recovery": false,
+      "success": true,
+      "steps": 131
+    },
+    {
+      "seed": 6,
+      "group": "clean",
+      "recovery": true,
+      "success": true,
+      "steps": 131
+    },
+    {
+      "seed": 7,
+      "group": "invalid_object",
+      "recovery": false,
+      "success": false,
+      "steps": 0
+    },
+    {
+      "seed": 7,
+      "group": "invalid_object",
+      "recovery": true,
+      "success": true,
+      "steps": 133
+    },
+    {
+      "seed": 8,
+      "group": "drop_after_lift",
+      "recovery": false,
+      "success": false,
+      "steps": 77
+    },
+    {
+      "seed": 8,
+      "group": "drop_after_lift",
+      "recovery": true,
+      "success": true,
+      "steps": 191
+    },
+    {
+      "seed": 9,
+      "group": "clean",
+      "recovery": false,
+      "success": true,
+      "steps": 132
+    },
+    {
+      "seed": 9,
+      "group": "clean",
+      "recovery": true,
+      "success": true,
+      "steps": 132
+    },
+    {
+      "seed": 10,
+      "group": "invalid_object",
+      "recovery": false,
+      "success": false,
+      "steps": 0
+    },
+    {
+      "seed": 10,
+      "group": "invalid_object",
+      "recovery": true,
+      "success": true,
+      "steps": 129
+    },
+    {
+      "seed": 11,
+      "group": "drop_after_lift",
+      "recovery": false,
+      "success": false,
+      "steps": 76
+    },
+    {
+      "seed": 11,
+      "group": "drop_after_lift",
+      "recovery": true,
+      "success": true,
+      "steps": 197
+    },
+    {
+      "seed": 12,
+      "group": "clean",
+      "recovery": false,
+      "success": true,
+      "steps": 135
+    },
+    {
+      "seed": 12,
+      "group": "clean",
+      "recovery": true,
+      "success": true,
+      "steps": 135
+    },
+    {
+      "seed": 13,
+      "group": "invalid_object",
+      "recovery": false,
+      "success": false,
+      "steps": 0
+    },
+    {
+      "seed": 13,
+      "group": "invalid_object",
+      "recovery": true,
+      "success": true,
+      "steps": 133
+    },
+    {
+      "seed": 14,
+      "group": "drop_after_lift",
+      "recovery": false,
+      "success": false,
+      "steps": 76
+    },
+    {
+      "seed": 14,
+      "group": "drop_after_lift",
+      "recovery": true,
+      "success": true,
+      "steps": 196
+    },
+    {
+      "seed": 15,
+      "group": "clean",
+      "recovery": false,
+      "success": true,
+      "steps": 135
+    },
+    {
+      "seed": 15,
+      "group": "clean",
+      "recovery": true,
+      "success": true,
+      "steps": 135
+    },
+    {
+      "seed": 16,
+      "group": "invalid_object",
+      "recovery": false,
+      "success": false,
+      "steps": 0
+    },
+    {
+      "seed": 16,
+      "group": "invalid_object",
+      "recovery": true,
+      "success": true,
+      "steps": 133
+    },
+    {
+      "seed": 17,
+      "group": "drop_after_lift",
+      "recovery": false,
+      "success": false,
+      "steps": 77
+    },
+    {
+      "seed": 17,
+      "group": "drop_after_lift",
+      "recovery": true,
+      "success": true,
+      "steps": 191
+    },
+    {
+      "seed": 18,
+      "group": "clean",
+      "recovery": false,
+      "success": true,
+      "steps": 136
+    },
+    {
+      "seed": 18,
+      "group": "clean",
+      "recovery": true,
+      "success": true,
+      "steps": 136
+    },
+    {
+      "seed": 19,
+      "group": "invalid_object",
+      "recovery": false,
+      "success": false,
+      "steps": 0
+    },
+    {
+      "seed": 19,
+      "group": "invalid_object",
+      "recovery": true,
+      "success": true,
+      "steps": 135
+    },
+    {
+      "seed": 20,
+      "group": "drop_after_lift",
+      "recovery": false,
+      "success": false,
+      "steps": 76
+    },
+    {
+      "seed": 20,
+      "group": "drop_after_lift",
+      "recovery": true,
+      "success": true,
+      "steps": 195
+    },
+    {
+      "seed": 21,
+      "group": "clean",
+      "recovery": false,
+      "success": true,
+      "steps": 137
+    },
+    {
+      "seed": 21,
+      "group": "clean",
+      "recovery": true,
+      "success": true,
+      "steps": 137
+    },
+    {
+      "seed": 22,
+      "group": "invalid_object",
+      "recovery": false,
+      "success": false,
+      "steps": 0
+    },
+    {
+      "seed": 22,
+      "group": "invalid_object",
+      "recovery": true,
+      "success": true,
+      "steps": 132
+    },
+    {
+      "seed": 23,
+      "group": "drop_after_lift",
+      "recovery": false,
+      "success": false,
+      "steps": 77
+    },
+    {
+      "seed": 23,
+      "group": "drop_after_lift",
+      "recovery": true,
+      "success": true,
+      "steps": 199
+    }
+  ]
+}

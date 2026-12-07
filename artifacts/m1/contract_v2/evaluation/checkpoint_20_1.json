@@ -1,0 +1,408 @@
+{
+  "seed": 20,
+  "recovery": true,
+  "group": "normal",
+  "success": false,
+  "steps": 131,
+  "trace": [
+    {
+      "state": "plan",
+      "attempt": 0,
+      "replan_reason": null,
+      "scene": {
+        "source": "simulator_ground_truth",
+        "object_id": "block",
+        "object": [
+          1.2284509248858817,
+          0.7558835578087938,
+          0.4247020904302566
+        ],
+        "gripper": [
+          1.3419347540722983,
+          0.74910104854855,
+          0.534725189151499
+        ],
+        "goal": [
+          1.3146855397452106,
+          0.6205929164545135,
+          0.4246997490299934
+        ],
+        "holding": false,
+        "lift_verified": false,
+        "workspace": {
+          "low": [
+            1.0,
+            0.35,
+            0.4
+          ],
+          "high": [
+            1.65,
+            1.15,
+            0.85
+          ]
+        },
+        "steps": 0
+      }
+    },
+    {
+      "state": "validate",
+      "plan": {
+        "actions": [
+          {
+            "skill": "approach",
+            "object_id": "block"
+          },
+          {
+            "skill": "pick",
+            "object_id": "block"
+          },
+          {
+            "skill": "lift",
+            "object_id": "block"
+          },
+          {
+            "skill": "move_to_goal",
+            "object_id": "block"
+          },
+          {
+            "skill": "release",
+            "object_id": "block"
+          },
+          {
+            "skill": "home",
+            "object_id": "block"
+          }
+        ]
+      }
+    },
+    {
+      "state": "execute",
+      "skill": "approach",
+      "step": 0
+    },
+    {
+      "state": "verify",
+      "skill": "approach",
+      "ok": true,
+      "scene": {
+        "source": "simulator_ground_truth",
+        "object_id": "block",
+        "object": [
+          1.2284509248859083,
+          0.7558835578087938,
+          0.4247844276851048
+        ],
+        "gripper": [
+          1.2353635455882754,
+          0.7554837031226693,
+          0.5249845058027985
+        ],
+        "goal": [
+          1.3146855397452106,
+          0.6205929164545135,
+          0.4246997490299934
+        ],
+        "holding": false,
+        "lift_verified": false,
+        "workspace": {
+          "low": [
+            1.0,
+            0.35,
+            0.4
+          ],
+          "high": [
+            1.65,
+            1.15,
+            0.85
+          ]
+        },
+        "steps": 13
+      }
+    },
+    {
+      "state": "execute",
+      "skill": "pick",
+      "step": 13
+    },
+    {
+      "state": "verify",
+      "skill": "pick",
+      "ok": true,
+      "scene": {
+        "source": "simulator_ground_truth",
+        "object_id": "block",
+        "object": [
+          1.22836064744673,
+          0.7558810676507244,
+          0.42439266080931926
+        ],
+        "gripper": [
+          1.2284968179584534,
+          0.7558828982190865,
+          0.42449641157024987
+        ],
+        "goal": [
+          1.3146855397452106,
+          0.6205929164545135,
+          0.4246997490299934
+        ],
+        "holding": true,
+        "lift_verified": false,
+        "workspace": {
+          "low": [
+            1.0,
+            0.35,
+            0.4
+          ],
+          "high": [
+            1.65,
+            1.15,
+            0.85
+          ]
+        },
+        "steps": 43
+      }
+    },
+    {
+      "state": "execute",
+      "skill": "lift",
+      "step": 43
+    },
+    {
+      "state": "verify",
+      "skill": "lift",
+      "ok": true,
+      "scene": {
+        "source": "simulator_ground_truth",
+        "object_id": "block",
+        "object": [
+          1.2289905874616238,
+          0.7558918254755077,
+          0.536452388069688
+        ],
+        "gripper": [
+          1.2283355441854706,
+          0.7558776519567196,
+          0.5370084281775536
+        ],
+        "goal": [
+          1.3146855397452106,
+          0.6205929164545135,
+          0.4246997490299934
+        ],
+        "holding": true,
+        "lift_verified": true,
+        "workspace": {
+          "low": [
+            1.0,
+            0.35,
+            0.4
+          ],
+          "high": [
+            1.65,
+            1.15,
+            0.85
+          ]
+        },
+        "steps": 56
+      }
+    },
+    {
+      "state": "execute",
+      "skill": "move_to_goal",
+      "step": 56
+    },
+    {
+      "state": "verify",
+      "skill": "move_to_goal",
+      "ok": true,
+      "scene": {
+        "source": "simulator_ground_truth",
+        "object_id": "block",
+        "object": [
+          1.3165886352858984,
+          0.6210628392565133,
+          0.43894614425392775
+        ],
+        "gripper": [
+          1.3143684225124397,
+          0.621046389088941,
+          0.44032863966985336
+        ],
+        "goal": [
+          1.3146855397452106,
+          0.6205929164545135,
+          0.4246997490299934
+        ],
+        "holding": true,
+        "lift_verified": true,
+        "workspace": {
+          "low": [
+            1.0,
+            0.35,
+            0.4
+          ],
+          "high": [
+            1.65,
+            1.15,
+            0.85
+          ]
+        },
+        "steps": 82
+      }
+    },
+    {
+      "state": "execute",
+      "skill": "release",
+      "step": 82
+    },
+    {
+      "state": "verify",
+      "skill": "release",
+      "ok": true,
+      "scene": {
+        "source": "simulator_ground_truth",
+        "object_id": "block",
+        "object": [
+          1.3167292108400277,
+          0.6207593409600535,
+          0.4247844739035644
+        ],
+        "gripper": [
+          1.3147593084869151,
+          0.6205804678150083,
+          0.43196140391048043
+        ],
+        "goal": [
+          1.3146855397452106,
+          0.6205929164545135,
+          0.4246997490299934
+        ],
+        "holding": false,
+        "lift_verified": true,
+        "workspace": {
+          "low": [
+            1.0,
+            0.35,
+            0.4
+          ],
+          "high": [
+            1.65,
+            1.15,
+            0.85
+          ]
+        },
+        "steps": 106
+      }
+    },
+    {
+      "state": "execute",
+      "skill": "home",
+      "step": 106
+    },
+    {
+      "state": "verify",
+      "skill": "home",
+      "ok": true,
+      "scene": {
+        "source": "simulator_ground_truth",
+        "object_id": "block",
+        "object": [
+          1.3167292109214144,
+          0.6207593407664695,
+          0.4247844891595534
+        ],
+        "gripper": [
+          1.3402448378341087,
+          0.7416146716329337,
+          0.5337138591206907
+        ],
+        "goal": [
+          1.3146855397452106,
+          0.6205929164545135,
+          0.4246997490299934
+        ],
+        "holding": false,
+        "lift_verified": true,
+        "workspace": {
+          "low": [
+            1.0,
+            0.35,
+            0.4
+          ],
+          "high": [
+            1.65,
+            1.15,
+            0.85
+          ]
+        },
+        "steps": 131
+      }
+    },
+    {
+      "state": "done",
+      "step": 131
+    }
+  ],
+  "api_metrics": [
+    {
+      "call": 1,
+      "kind": "planning",
+      "status": "ok",
+      "prompt_version": "m1-full-remaining-v2",
+      "replan_reason": null,
+      "max_tokens": 2048,
+      "thinking_requested": "disabled",
+      "finish_reason": "stop",
+      "parse_result": "valid_json",
+      "usage": {
+        "prompt_tokens": 652,
+        "completion_tokens": 68,
+        "total_tokens": 720,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 140
+      },
+      "model": "deepseek-flash",
+      "content_chars": 250,
+      "reasoning_content_present": false,
+      "latency_seconds": 4.971160000000964
+    }
+  ],
+  "final_scene": {
+    "source": "simulator_ground_truth",
+    "object_id": "block",
+    "object": [
+      1.3167292109214144,
+      0.6207593407664695,
+      0.4247844891595534
+    ],
+    "gripper": [
+      1.3402448378341087,
+      0.7416146716329337,
+      0.5337138591206907
+    ],
+    "goal": [
+      1.3146855397452106,
+      0.6205929164545135,
+      0.4246997490299934
+    ],
+    "holding": false,
+    "lift_verified": true,
+    "workspace": {
+      "low": [
+        1.0,
+        0.35,
+        0.4
+      ],
+      "high": [
+        1.65,
+        1.15,
+        0.85
+      ]
+    },
+    "steps": 131
+  }
+}

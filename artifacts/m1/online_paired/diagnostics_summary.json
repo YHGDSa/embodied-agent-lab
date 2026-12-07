@@ -1,0 +1,93 @@
+{
+  "planning_calls": 47,
+  "api_wait_seconds": 290.20469229998344,
+  "total_tokens": 14839,
+  "prompt_tokens": 13787,
+  "completion_tokens": 1052,
+  "finish_reasons": {
+    "stop": 47
+  },
+  "parse_results": {
+    "valid_json": 47
+  },
+  "reasoning_content_present_calls": 0,
+  "terminal_failure_reasons": {
+    "terminal physical verification failed": 18,
+    "physical verification failed: lift": 3
+  },
+  "initial_pairs_identical": true,
+  "fault_exposure": [
+    {
+      "seed": 6,
+      "recovery": false,
+      "fault_injected": false,
+      "success": false
+    },
+    {
+      "seed": 6,
+      "recovery": true,
+      "fault_injected": true,
+      "success": false
+    },
+    {
+      "seed": 7,
+      "recovery": false,
+      "fault_injected": false,
+      "success": false
+    },
+    {
+      "seed": 7,
+      "recovery": true,
+      "fault_injected": true,
+      "success": false
+    },
+    {
+      "seed": 8,
+      "recovery": false,
+      "fault_injected": false,
+      "success": false
+    },
+    {
+      "seed": 8,
+      "recovery": true,
+      "fault_injected": false,
+      "success": false
+    },
+    {
+      "seed": 9,
+      "recovery": false,
+      "fault_injected": false,
+      "success": false
+    },
+    {
+      "seed": 9,
+      "recovery": true,
+      "fault_injected": true,
+      "success": false
+    },
+    {
+      "seed": 10,
+      "recovery": false,
+      "fault_injected": false,
+      "success": false
+    },
+    {
+      "seed": 10,
+      "recovery": true,
+      "fault_injected": false,
+      "success": false
+    },
+    {
+      "seed": 11,
+      "recovery": false,
+      "fault_injected": false,
+      "success": false
+    },
+    {
+      "seed": 11,
+      "recovery": true,
+      "fault_injected": true,
+      "success": true
+    }
+  ]
+}

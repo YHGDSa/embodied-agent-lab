@@ -1,0 +1,182 @@
+[
+  {
+    "seed": 100,
+    "max_obs_error": 0.006022704633934457,
+    "max_next_obs_error": 0.006022704633934457,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.006336985598105466,
+    "passed": false
+  },
+  {
+    "seed": 101,
+    "max_obs_error": 0.012725232120157904,
+    "max_next_obs_error": 0.012725232120157904,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.006411248385237912,
+    "passed": false
+  },
+  {
+    "seed": 102,
+    "max_obs_error": 0.00633069762583882,
+    "max_next_obs_error": 0.00633069762583882,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.006546853010000643,
+    "passed": false
+  },
+  {
+    "seed": 103,
+    "max_obs_error": 0.011401848301430692,
+    "max_next_obs_error": 0.011401848301430692,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.007070423999444403,
+    "passed": false
+  },
+  {
+    "seed": 104,
+    "max_obs_error": 0.013257335355528116,
+    "max_next_obs_error": 0.013257335355528116,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.007439463561510078,
+    "passed": false
+  },
+  {
+    "seed": 105,
+    "max_obs_error": 0.010829199288719699,
+    "max_next_obs_error": 0.010829199288719699,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.006608687001987799,
+    "passed": false
+  },
+  {
+    "seed": 106,
+    "max_obs_error": 0.01139711413852882,
+    "max_next_obs_error": 0.01139711413852882,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.0061927202573004905,
+    "passed": false
+  },
+  {
+    "seed": 107,
+    "max_obs_error": 0.012976510018835614,
+    "max_next_obs_error": 0.012976510018835614,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.006145862046096145,
+    "passed": false
+  },
+  {
+    "seed": 108,
+    "max_obs_error": 0.01291462183529649,
+    "max_next_obs_error": 0.01291462183529649,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.006647152321572346,
+    "passed": false
+  },
+  {
+    "seed": 109,
+    "max_obs_error": 0.011362917058534547,
+    "max_next_obs_error": 0.011362917058534547,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.006351609535475861,
+    "passed": false
+  },
+  {
+    "seed": 110,
+    "max_obs_error": 0.00481567936856352,
+    "max_next_obs_error": 0.00481567936856352,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.007128705058477654,
+    "passed": false
+  },
+  {
+    "seed": 111,
+    "max_obs_error": 0.012578091221953658,
+    "max_next_obs_error": 0.012578091221953658,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.00622436054400691,
+    "passed": false
+  },
+  {
+    "seed": 112,
+    "max_obs_error": 0.010659637776885916,
+    "max_next_obs_error": 0.010659637776885916,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.0073080949125980685,
+    "passed": false
+  },
+  {
+    "seed": 113,
+    "max_obs_error": 0.011195703590637134,
+    "max_next_obs_error": 0.011195703590637134,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.00757841639523115,
+    "passed": false
+  },
+  {
+    "seed": 114,
+    "max_obs_error": 0.01135399627293664,
+    "max_next_obs_error": 0.01135399627293664,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.006719870347822908,
+    "passed": false
+  },
+  {
+    "seed": 115,
+    "max_obs_error": 0.011017350046800206,
+    "max_next_obs_error": 0.011017350046800206,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.006628728327213616,
+    "passed": false
+  },
+  {
+    "seed": 116,
+    "max_obs_error": 0.011296846553881301,
+    "max_next_obs_error": 0.011296846553881301,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.007195796606533745,
+    "passed": false
+  },
+  {
+    "seed": 117,
+    "max_obs_error": 0.011793905810332813,
+    "max_next_obs_error": 0.011793905810332813,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.007179480019960483,
+    "passed": false
+  },
+  {
+    "seed": 118,
+    "max_obs_error": 0.011094128161838695,
+    "max_next_obs_error": 0.011094128161838695,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.007133167736325131,
+    "passed": false
+  },
+  {
+    "seed": 119,
+    "max_obs_error": 0.023544742590595427,
+    "max_next_obs_error": 0.023544742590595427,
+    "tolerance": 1e-09,
+    "success": true,
+    "home_distance_m": 0.006281714964893694,
+    "passed": false
+  }
+]

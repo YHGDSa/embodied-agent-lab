@@ -1,0 +1,86 @@
+{
+  "windows": [
+    {
+      "seed": 100,
+      "phase": "pick",
+      "start": 22,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 100,
+      "phase": "lift",
+      "start": 42,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 100,
+      "phase": "release",
+      "start": 83,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 101,
+      "phase": "pick",
+      "start": 23,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 101,
+      "phase": "lift",
+      "start": 43,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 101,
+      "phase": "release",
+      "start": 79,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 102,
+      "phase": "pick",
+      "start": 22,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 102,
+      "phase": "lift",
+      "start": 42,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 102,
+      "phase": "release",
+      "start": 83,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 103,
+      "phase": "pick",
+      "start": 23,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 103,
+      "phase": "lift",
+      "start": 43,
+      "max_learned_steps": 20
+    },
+    {
+      "seed": 103,
+      "phase": "release",
+      "start": 85,
+      "max_learned_steps": 20
+    }
+  ],
+  "arms": [
+    "old",
+    "fixed"
+  ],
+  "learned_steps_limit": 480,
+  "K": 8,
+  "H": 1,
+  "checkpoint": "artifacts\\m2\\pilot\\training\\checkpoint.pt",
+  "normalization": "float64 subtract/divide, float32 last",
+  "other_changes": null
+}

@@ -1,0 +1,5 @@
+﻿seed,group,recovery,success,first_plan_success,entered_recovery,steps,api_calls,api_wait_seconds,total_tokens,prompt_tokens,completion_tokens,unknown_usage_calls,failure_category,failure_reason,fault_injected
+12,normal,True,True,True,False,135,1,5.135596399999486,719,651,68,0,,,False
+13,normal,True,True,True,False,133,1,4.981399600001168,719,651,68,0,,,False
+14,normal,True,True,True,False,131,1,5.037746699999843,720,652,68,0,,,False
+15,normal,True,True,True,False,135,1,5.013395399997535,720,652,68,0,,,False

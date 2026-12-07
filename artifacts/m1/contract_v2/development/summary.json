@@ -1,0 +1,150 @@
+{
+  "protocol": {
+    "model": "deepseek-flash",
+    "stage": "development",
+    "seeds": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "normal_seeds": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "drop_seeds": [],
+    "max_steps": 600,
+    "max_tokens": 2048,
+    "thinking": "disabled",
+    "timeout_seconds": 45,
+    "max_planning_requests": 12,
+    "global_request_limit": 60,
+    "expected_episodes": 4,
+    "arms": {
+      "full_recovery": 3
+    },
+    "order": "seed ascending, no recovery then full recovery when paired",
+    "video_episodes": [],
+    "prompt_version": "m1-full-remaining-v2",
+    "system_prompt": "You are the skill-level planner for a physical Fetch tabletop task.\nReturn JSON only, with exactly this business schema: {\"actions\": [{\"skill\": \"...\", \"object_id\": \"block\"}]}.\nEach response MUST contain the COMPLETE REMAINING skill sequence needed to finish the task from the CURRENT scene, not just the next skill. A prefix such as approach alone is NOT a complete answer.\nTask: grasp block, physically lift it at least 0.06m, move to the tabletop goal, release it, and retreat home.\nAllowed skills: approach, pick, lift, move_to_goal, release, home. No extra fields, coordinates, success claims or invented objects.\nComplete initial-state JSON example (empty gripper, lift_verified=false):\n{\"actions\":[{\"skill\":\"approach\",\"object_id\":\"block\"},{\"skill\":\"pick\",\"object_id\":\"block\"},{\"skill\":\"lift\",\"object_id\":\"block\"},{\"skill\":\"move_to_goal\",\"object_id\":\"block\"},{\"skill\":\"release\",\"object_id\":\"block\"},{\"skill\":\"home\",\"object_id\":\"block\"}]}\nInterpret holding as CURRENT physical possession; lift_verified means a successful lift was observed earlier in this episode, not that the block is still held or still elevated.\nIf holding=true and lift_verified=false, do not approach or pick again; include lift, move_to_goal, release, home.\nIf holding=true and lift_verified=true, use the current positions and previous_error to choose the remaining sequence, normally move_to_goal, release, home; include lift again if the error/current height requires it.\nIf holding=false after a drop or failed grasp, reacquire with approach and pick, then lift, move_to_goal, release, home even if lift_verified=true from an earlier attempt.\nIf already released at the goal, use current positions and previous_error to avoid unnecessary regrasping; include any remaining retreat home.\nUse previous_error to repair the failed task, and return every remaining skill in one response. Do not report completion yourself: only the independent physical Oracle decides success. All plans are schema-checked and guarded before physical execution.",
+    "fault": null,
+    "resume_policy": "skip all completed; interrupted checkpoints retained as failures"
+  },
+  "completed_episodes": 4,
+  "expected_episodes": 4,
+  "planning_calls": 4,
+  "groups": [
+    {
+      "group": "normal",
+      "recovery": false,
+      "episodes": 0,
+      "successes": 0,
+      "first_plan_successes": 0,
+      "entered_recovery": 0,
+      "recovery_successes": 0,
+      "steps": 0,
+      "api_calls": 0,
+      "api_wait_seconds": 0,
+      "total_tokens": 0,
+      "unknown_usage_calls": 0,
+      "faults_injected": 0,
+      "recovery_requests": 0
+    },
+    {
+      "group": "normal",
+      "recovery": true,
+      "episodes": 4,
+      "successes": 4,
+      "first_plan_successes": 4,
+      "entered_recovery": 0,
+      "recovery_successes": 0,
+      "steps": 534,
+      "api_calls": 4,
+      "api_wait_seconds": 20.168138099998032,
+      "total_tokens": 2878,
+      "unknown_usage_calls": 0,
+      "faults_injected": 0,
+      "recovery_requests": 0
+    }
+  ],
+  "episodes": [
+    {
+      "seed": 12,
+      "group": "normal",
+      "recovery": true,
+      "success": true,
+      "first_plan_success": true,
+      "entered_recovery": false,
+      "steps": 135,
+      "api_calls": 1,
+      "api_wait_seconds": 5.135596399999486,
+      "total_tokens": 719,
+      "prompt_tokens": 651,
+      "completion_tokens": 68,
+      "unknown_usage_calls": 0,
+      "failure_category": "",
+      "failure_reason": "",
+      "fault_injected": false
+    },
+    {
+      "seed": 13,
+      "group": "normal",
+      "recovery": true,
+      "success": true,
+      "first_plan_success": true,
+      "entered_recovery": false,
+      "steps": 133,
+      "api_calls": 1,
+      "api_wait_seconds": 4.981399600001168,
+      "total_tokens": 719,
+      "prompt_tokens": 651,
+      "completion_tokens": 68,
+      "unknown_usage_calls": 0,
+      "failure_category": "",
+      "failure_reason": "",
+      "fault_injected": false
+    },
+    {
+      "seed": 14,
+      "group": "normal",
+      "recovery": true,
+      "success": true,
+      "first_plan_success": true,
+      "entered_recovery": false,
+      "steps": 131,
+      "api_calls": 1,
+      "api_wait_seconds": 5.037746699999843,
+      "total_tokens": 720,
+      "prompt_tokens": 652,
+      "completion_tokens": 68,
+      "unknown_usage_calls": 0,
+      "failure_category": "",
+      "failure_reason": "",
+      "fault_injected": false
+    },
+    {
+      "seed": 15,
+      "group": "normal",
+      "recovery": true,
+      "success": true,
+      "first_plan_success": true,
+      "entered_recovery": false,
+      "steps": 135,
+      "api_calls": 1,
+      "api_wait_seconds": 5.013395399997535,
+      "total_tokens": 720,
+      "prompt_tokens": 652,
+      "completion_tokens": 68,
+      "unknown_usage_calls": 0,
+      "failure_category": "",
+      "failure_reason": "",
+      "fault_injected": false
+    }
+  ],
+  "first_plan_action_distribution": {
+    "approach -> pick -> lift -> move_to_goal -> release -> home": 4
+  },
+  "failure_reasons": {}
+}

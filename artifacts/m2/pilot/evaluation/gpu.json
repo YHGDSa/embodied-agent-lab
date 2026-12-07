@@ -1,0 +1,17 @@
+{
+  "allocated_peak_mib": 11.22216796875,
+  "reserved_peak_mib": 24.0,
+  "nvidia_before_mib": 4330,
+  "nvidia_max_total_mib": 4425,
+  "nvidia_samples_mib": [
+    4330,
+    4376,
+    4376,
+    4377,
+    4376,
+    4401,
+    4417,
+    4425,
+    4395
+  ]
+}

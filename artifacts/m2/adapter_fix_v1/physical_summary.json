@@ -1,0 +1,438 @@
+{
+  "learned_steps": 480,
+  "windows_completed": 12,
+  "windows": [
+    {
+      "seed": 100,
+      "phase": "pick",
+      "start": 22,
+      "paired_initial_exact": true,
+      "first_action_old_fixed_max_delta": 0.0012587308883666992,
+      "max_paired_action_delta": 0.08583807945251465,
+      "old": {
+        "holding_before": false,
+        "holding_final": true,
+        "holding_steps": 18,
+        "first_z_abs_error": 0.0014366520155206786,
+        "goal_distance_m": 0.24036193389822627,
+        "saturation_fraction": 0.075,
+        "maximum_normalized_drift": {
+          "index": 19,
+          "feature": "object_angular_velocity_z",
+          "value": 11.888999938964844
+        }
+      },
+      "fixed": {
+        "holding_before": false,
+        "holding_final": true,
+        "holding_steps": 18,
+        "first_z_abs_error": 0.001452454696966754,
+        "goal_distance_m": 0.2411907254896242,
+        "saturation_fraction": 0.0625,
+        "maximum_normalized_drift": {
+          "index": 19,
+          "feature": "object_angular_velocity_z",
+          "value": 11.889634132385254
+        }
+      },
+      "final_object_position_delta_m": 0.004163170144307173,
+      "final_gripper_position_delta_m": 0.004842742379386861
+    },
+    {
+      "seed": 100,
+      "phase": "lift",
+      "start": 42,
+      "paired_initial_exact": true,
+      "first_action_old_fixed_max_delta": 0.0012151002883911133,
+      "max_paired_action_delta": 0.008911162614822388,
+      "old": {
+        "holding_before": true,
+        "holding_final": false,
+        "holding_steps": 19,
+        "first_z_abs_error": 0.6333938625454902,
+        "goal_distance_m": 0.32448953163247823,
+        "saturation_fraction": 0.0375,
+        "maximum_normalized_drift": {
+          "index": 12,
+          "feature": "object_rotation_y",
+          "value": -14.066666603088379
+        }
+      },
+      "fixed": {
+        "holding_before": true,
+        "holding_final": false,
+        "holding_steps": 19,
+        "first_z_abs_error": 0.6330742028355598,
+        "goal_distance_m": 0.32442610247831916,
+        "saturation_fraction": 0.0375,
+        "maximum_normalized_drift": {
+          "index": 12,
+          "feature": "object_rotation_y",
+          "value": -13.923669815063477
+        }
+      },
+      "final_object_position_delta_m": 0.0002569748912981969,
+      "final_gripper_position_delta_m": 0.0005916447434245895
+    },
+    {
+      "seed": 100,
+      "phase": "release",
+      "start": 83,
+      "paired_initial_exact": true,
+      "first_action_old_fixed_max_delta": 0.0007901191711425781,
+      "max_paired_action_delta": 0.009728401899337769,
+      "old": {
+        "holding_before": true,
+        "holding_final": false,
+        "holding_steps": 0,
+        "first_z_abs_error": 0.00847667875082525,
+        "goal_distance_m": 0.004203516151923269,
+        "saturation_fraction": 0.0875,
+        "maximum_normalized_drift": {
+          "index": 15,
+          "feature": "object_relative_velocity_y",
+          "value": -5.027447700500488
+        }
+      },
+      "fixed": {
+        "holding_before": true,
+        "holding_final": false,
+        "holding_steps": 0,
+        "first_z_abs_error": 0.0085995984295133,
+        "goal_distance_m": 0.004203516151923269,
+        "saturation_fraction": 0.075,
+        "maximum_normalized_drift": {
+          "index": 15,
+          "feature": "object_relative_velocity_y",
+          "value": -5.028078556060791
+        }
+      },
+      "final_object_position_delta_m": 0.0,
+      "final_gripper_position_delta_m": 0.00027423666009912675
+    },
+    {
+      "seed": 101,
+      "phase": "pick",
+      "start": 23,
+      "paired_initial_exact": true,
+      "first_action_old_fixed_max_delta": 0.0011362135410308838,
+      "max_paired_action_delta": 0.002105340361595154,
+      "old": {
+        "holding_before": false,
+        "holding_final": true,
+        "holding_steps": 16,
+        "first_z_abs_error": 0.008451480316535198,
+        "goal_distance_m": 0.16178925071328698,
+        "saturation_fraction": 0.05,
+        "maximum_normalized_drift": {
+          "index": 19,
+          "feature": "object_angular_velocity_z",
+          "value": 13.895872116088867
+        }
+      },
+      "fixed": {
+        "holding_before": false,
+        "holding_final": true,
+        "holding_steps": 16,
+        "first_z_abs_error": 0.00844750170649644,
+        "goal_distance_m": 0.16172961564975025,
+        "saturation_fraction": 0.05,
+        "maximum_normalized_drift": {
+          "index": 19,
+          "feature": "object_angular_velocity_z",
+          "value": 13.897027969360352
+        }
+      },
+      "final_object_position_delta_m": 0.00010746078390826888,
+      "final_gripper_position_delta_m": 0.00012082624471195778
+    },
+    {
+      "seed": 101,
+      "phase": "lift",
+      "start": 43,
+      "paired_initial_exact": true,
+      "first_action_old_fixed_max_delta": 0.0009922981262207031,
+      "max_paired_action_delta": 0.29953673481941223,
+      "old": {
+        "holding_before": true,
+        "holding_final": false,
+        "holding_steps": 13,
+        "first_z_abs_error": 0.6541215789318088,
+        "goal_distance_m": 0.24024584131103877,
+        "saturation_fraction": 0.025,
+        "maximum_normalized_drift": {
+          "index": 18,
+          "feature": "object_angular_velocity_y",
+          "value": 454.84185791015625
+        }
+      },
+      "fixed": {
+        "holding_before": true,
+        "holding_final": false,
+        "holding_steps": 13,
+        "first_z_abs_error": 0.6538124766945842,
+        "goal_distance_m": 0.24544392547602545,
+        "saturation_fraction": 0.0375,
+        "maximum_normalized_drift": {
+          "index": 11,
+          "feature": "object_rotation_x",
+          "value": 1797.3038330078125
+        }
+      },
+      "final_object_position_delta_m": 0.0068245973559430614,
+      "final_gripper_position_delta_m": 0.008544823731629311
+    },
+    {
+      "seed": 101,
+      "phase": "release",
+      "start": 79,
+      "paired_initial_exact": true,
+      "first_action_old_fixed_max_delta": 0.0009240508079528809,
+      "max_paired_action_delta": 0.013454914093017578,
+      "old": {
+        "holding_before": true,
+        "holding_final": false,
+        "holding_steps": 1,
+        "first_z_abs_error": 0.01928749312992062,
+        "goal_distance_m": 0.00323662406436311,
+        "saturation_fraction": 0.0625,
+        "maximum_normalized_drift": {
+          "index": 16,
+          "feature": "object_relative_velocity_z",
+          "value": -5.278690338134766
+        }
+      },
+      "fixed": {
+        "holding_before": true,
+        "holding_final": false,
+        "holding_steps": 1,
+        "first_z_abs_error": 0.019261967440795558,
+        "goal_distance_m": 0.003228838188909516,
+        "saturation_fraction": 0.0625,
+        "maximum_normalized_drift": {
+          "index": 16,
+          "feature": "object_relative_velocity_z",
+          "value": -5.278985977172852
+        }
+      },
+      "final_object_position_delta_m": 1.4885739581512271e-05,
+      "final_gripper_position_delta_m": 0.0002039407474106194
+    },
+    {
+      "seed": 102,
+      "phase": "pick",
+      "start": 22,
+      "paired_initial_exact": true,
+      "first_action_old_fixed_max_delta": 0.0010579824447631836,
+      "max_paired_action_delta": 0.038648128509521484,
+      "old": {
+        "holding_before": false,
+        "holding_final": true,
+        "holding_steps": 17,
+        "first_z_abs_error": 0.00025678304167398025,
+        "goal_distance_m": 0.23047734670883058,
+        "saturation_fraction": 0.05,
+        "maximum_normalized_drift": {
+          "index": 17,
+          "feature": "object_angular_velocity_x",
+          "value": 2.154592752456665
+        }
+      },
+      "fixed": {
+        "holding_before": false,
+        "holding_final": true,
+        "holding_steps": 17,
+        "first_z_abs_error": 0.000198512050825439,
+        "goal_distance_m": 0.2299766883046061,
+        "saturation_fraction": 0.075,
+        "maximum_normalized_drift": {
+          "index": 17,
+          "feature": "object_angular_velocity_x",
+          "value": 2.1540615558624268
+        }
+      },
+      "final_object_position_delta_m": 0.001848506169166833,
+      "final_gripper_position_delta_m": 0.0018433593631665432
+    },
+    {
+      "seed": 102,
+      "phase": "lift",
+      "start": 42,
+      "paired_initial_exact": true,
+      "first_action_old_fixed_max_delta": 0.0011546611785888672,
+      "max_paired_action_delta": 0.003232896327972412,
+      "old": {
+        "holding_before": true,
+        "holding_final": true,
+        "holding_steps": 20,
+        "first_z_abs_error": 0.6037463855743411,
+        "goal_distance_m": 0.23028314964568802,
+        "saturation_fraction": 0.025,
+        "maximum_normalized_drift": {
+          "index": 20,
+          "feature": "gripper_velocity_x",
+          "value": -5.870386600494385
+        }
+      },
+      "fixed": {
+        "holding_before": true,
+        "holding_final": true,
+        "holding_steps": 20,
+        "first_z_abs_error": 0.6034373280406001,
+        "goal_distance_m": 0.23045668811184322,
+        "saturation_fraction": 0.025,
+        "maximum_normalized_drift": {
+          "index": 20,
+          "feature": "gripper_velocity_x",
+          "value": -5.872104167938232
+        }
+      },
+      "final_object_position_delta_m": 0.000199322348509864,
+      "final_gripper_position_delta_m": 0.00019920851743365642
+    },
+    {
+      "seed": 102,
+      "phase": "release",
+      "start": 83,
+      "paired_initial_exact": true,
+      "first_action_old_fixed_max_delta": 0.0008697509765625,
+      "max_paired_action_delta": 0.0068778395652771,
+      "old": {
+        "holding_before": true,
+        "holding_final": false,
+        "holding_steps": 0,
+        "first_z_abs_error": 0.032189201401751966,
+        "goal_distance_m": 0.0026306814495391647,
+        "saturation_fraction": 0.1125,
+        "maximum_normalized_drift": {
+          "index": 16,
+          "feature": "object_relative_velocity_z",
+          "value": -2.9124042987823486
+        }
+      },
+      "fixed": {
+        "holding_before": true,
+        "holding_final": false,
+        "holding_steps": 0,
+        "first_z_abs_error": 0.032132770704310865,
+        "goal_distance_m": 0.0026306814495391647,
+        "saturation_fraction": 0.1125,
+        "maximum_normalized_drift": {
+          "index": 16,
+          "feature": "object_relative_velocity_z",
+          "value": -2.9141762256622314
+        }
+      },
+      "final_object_position_delta_m": 0.0,
+      "final_gripper_position_delta_m": 8.831124978835079e-05
+    },
+    {
+      "seed": 103,
+      "phase": "pick",
+      "start": 23,
+      "paired_initial_exact": true,
+      "first_action_old_fixed_max_delta": 0.0009798109531402588,
+      "max_paired_action_delta": 0.0013640820980072021,
+      "old": {
+        "holding_before": false,
+        "holding_final": true,
+        "holding_steps": 17,
+        "first_z_abs_error": 0.0011730123317718055,
+        "goal_distance_m": 0.3271019836360021,
+        "saturation_fraction": 0.1,
+        "maximum_normalized_drift": {
+          "index": 17,
+          "feature": "object_angular_velocity_x",
+          "value": -16.030601501464844
+        }
+      },
+      "fixed": {
+        "holding_before": false,
+        "holding_final": true,
+        "holding_steps": 17,
+        "first_z_abs_error": 0.001160063222694352,
+        "goal_distance_m": 0.32709742122562296,
+        "saturation_fraction": 0.1,
+        "maximum_normalized_drift": {
+          "index": 17,
+          "feature": "object_angular_velocity_x",
+          "value": -16.030778884887695
+        }
+      },
+      "final_object_position_delta_m": 5.7390499348971126e-05,
+      "final_gripper_position_delta_m": 7.666390336530152e-05
+    },
+    {
+      "seed": 103,
+      "phase": "lift",
+      "start": 43,
+      "paired_initial_exact": true,
+      "first_action_old_fixed_max_delta": 0.0011621713638305664,
+      "max_paired_action_delta": 0.0033131837844848633,
+      "old": {
+        "holding_before": true,
+        "holding_final": true,
+        "holding_steps": 20,
+        "first_z_abs_error": 0.6163465541601184,
+        "goal_distance_m": 0.2930253944867448,
+        "saturation_fraction": 0.0375,
+        "maximum_normalized_drift": {
+          "index": 21,
+          "feature": "gripper_velocity_y",
+          "value": 6.7157487869262695
+        }
+      },
+      "fixed": {
+        "holding_before": true,
+        "holding_final": true,
+        "holding_steps": 20,
+        "first_z_abs_error": 0.6160691615939143,
+        "goal_distance_m": 0.293078472462987,
+        "saturation_fraction": 0.0375,
+        "maximum_normalized_drift": {
+          "index": 21,
+          "feature": "gripper_velocity_y",
+          "value": 6.716495037078857
+        }
+      },
+      "final_object_position_delta_m": 0.00014346581679458906,
+      "final_gripper_position_delta_m": 0.00014349382917312883
+    },
+    {
+      "seed": 103,
+      "phase": "release",
+      "start": 85,
+      "paired_initial_exact": true,
+      "first_action_old_fixed_max_delta": 0.0004293769598007202,
+      "max_paired_action_delta": 0.0076250359416007996,
+      "old": {
+        "holding_before": true,
+        "holding_final": false,
+        "holding_steps": 0,
+        "first_z_abs_error": 0.038310751705297186,
+        "goal_distance_m": 0.003862543804972156,
+        "saturation_fraction": 0.125,
+        "maximum_normalized_drift": {
+          "index": 16,
+          "feature": "object_relative_velocity_z",
+          "value": -2.8283090591430664
+        }
+      },
+      "fixed": {
+        "holding_before": true,
+        "holding_final": false,
+        "holding_steps": 0,
+        "first_z_abs_error": 0.038230151324399664,
+        "goal_distance_m": 0.003862543804972156,
+        "saturation_fraction": 0.1125,
+        "maximum_normalized_drift": {
+          "index": 16,
+          "feature": "object_relative_velocity_z",
+          "value": -2.8059749603271484
+        }
+      },
+      "final_object_position_delta_m": 0.0,
+      "final_gripper_position_delta_m": 0.00021458061293084957
+    }
+  ]
+}

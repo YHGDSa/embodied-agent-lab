@@ -1,0 +1,13 @@
+{
+  "status": "max_steps",
+  "completed_steps": 5000,
+  "data_loading_seconds": 0.12348019999990356,
+  "train_and_train_checks_wall_seconds": 10.10779679999905,
+  "synchronized_optimizer_seconds": 9.051689700045245,
+  "allocated_peak_mib": 23.76806640625,
+  "reserved_peak_mib": 50.0,
+  "nvidia_before_mib": 4643,
+  "nvidia_max_sampled_mib": 4647,
+  "checkpoint_reload_error": 0.0,
+  "remaining_budget_seconds": 1126.4625610999974
+}
