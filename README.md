@@ -6,6 +6,8 @@ Experiments in skill planning, physical verification, and learning-policy failur
 
 This learning project has two stages. M1 connects a text planner to scripted robot skills and a physical oracle. M2 explores state-based learned policies and records their unsuccessful closed-loop evaluation.
 
+[![30-second stage showcase, including M1 evidence and archived M2 failure](artifacts/stage_showcase/embodied_stage_preview.gif)](artifacts/stage_showcase/embodied_stage_30s.mp4)
+
 **[Watch the 30-second showcase](artifacts/stage_showcase/embodied_stage_30s.mp4)** · [Video sources and validation](docs/STAGE_VIDEO_SOURCES_2026-12-07.md)
 
 The video distinguishes the historical real DeepSeek API episode, independent v2 evaluation, scripted drop failure, and M2 failure.

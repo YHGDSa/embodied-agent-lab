@@ -4,6 +4,8 @@
 
 学习与实验项目，阶段交付已封存。M1 研究技能级规划与物理核验，M2 保留学习策略闭环失败的记录。
 
+[![30 秒阶段演示，含 M1 证据与 M2 失败边界](artifacts/stage_showcase/embodied_stage_preview.gif)](artifacts/stage_showcase/embodied_stage_30s.mp4)
+
 **阶段展示成片：[播放 30 秒视频](artifacts/stage_showcase/embodied_stage_30s.mp4)**（静音、画内字幕）。
 依次标明真实 DeepSeek API 旧契约录像、v2 独立评测数据卡、规则掉落失败与 M2 学习失败；
 v2 未触发恢复，不证明恢复收益。结尾明确 M2 学习闭环未通过、已封存、未进入部署优化。

@@ -14,6 +14,22 @@
       "bytes": 1695
     },
     {
+      "path": "GITHUB_PACKAGE.md",
+      "bytes": 1221
+    },
+    {
+      "path": "README.md",
+      "bytes": 3691
+    },
+    {
+      "path": "README.zh-CN.md",
+      "bytes": 5383
+    },
+    {
+      "path": "README_HISTORY_2026-12-06.md",
+      "bytes": 6850
+    },
+    {
       "path": "artifacts/m1/contract_v2/development/checkpoint_12_1.json",
       "bytes": 8753
     },
@@ -1046,16 +1062,16 @@
       "bytes": 441
     },
     {
-      "path": "artifacts/m2/integrated_v1/A/train_100_final.png",
-      "bytes": 61186
-    },
-    {
       "path": "artifacts/m2/integrated_v1/A/train_100_H1.json",
       "bytes": 17055
     },
     {
       "path": "artifacts/m2/integrated_v1/A/train_100_H1.mp4",
       "bytes": 187611
+    },
+    {
+      "path": "artifacts/m2/integrated_v1/A/train_100_final.png",
+      "bytes": 61186
     },
     {
       "path": "artifacts/m2/integrated_v1/A/train_101_H1.json",
@@ -1694,16 +1710,16 @@
       "bytes": 327
     },
     {
-      "path": "artifacts/m2/skill_conditioned_v1/train_100_final.png",
-      "bytes": 66123
-    },
-    {
       "path": "artifacts/m2/skill_conditioned_v1/train_100_H1.json",
       "bytes": 112781
     },
     {
       "path": "artifacts/m2/skill_conditioned_v1/train_100_H1.mp4",
       "bytes": 53956
+    },
+    {
+      "path": "artifacts/m2/skill_conditioned_v1/train_100_final.png",
+      "bytes": 66123
     },
     {
       "path": "artifacts/m2/skill_conditioned_v1/train_101_H1.json",
@@ -1838,6 +1854,10 @@
       "bytes": 1165994
     },
     {
+      "path": "artifacts/stage_showcase/embodied_stage_preview.gif",
+      "bytes": 1157766
+    },
+    {
       "path": "artifacts/stage_showcase/final_contact_sheet.jpg",
       "bytes": 124053
     },
@@ -1935,7 +1955,7 @@
     },
     {
       "path": "docs/STAGE_VIDEO_SOURCES_2026-12-07.md",
-      "bytes": 5451
+      "bytes": 5771
     },
     {
       "path": "embodied/__init__.py",
@@ -1968,22 +1988,6 @@
     {
       "path": "embodied/planning_contract.py",
       "bytes": 2167
-    },
-    {
-      "path": "GITHUB_PACKAGE.md",
-      "bytes": 1221
-    },
-    {
-      "path": "README.md",
-      "bytes": 3509
-    },
-    {
-      "path": "README.zh-CN.md",
-      "bytes": 5219
-    },
-    {
-      "path": "README_HISTORY_2026-12-06.md",
-      "bytes": 6850
     },
     {
       "path": "requirements-m2-lock.txt",
@@ -2098,5 +2102,5 @@
       "bytes": 2742
     }
   ],
-  "presentation_note": "2026-12-07: named Embodied Agent Lab; bilingual README added; original README retained in docs/README_PACKAGE_2026-12-07.md. Experiment assets unchanged."
+  "presentation_note": "2026-12-07: named Embodied Agent Lab; bilingual README added; original README retained in docs/README_PACKAGE_2026-12-07.md. Experiment assets unchanged. GIF preview added to both language homepages from the existing showcase MP4."
 }
